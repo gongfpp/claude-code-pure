@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="terminal_bg">#0C0C0D</color>
+    <color name="claude_orange">#D97757</color>
+    <color name="claude_orange_dark">#B85C3E</color>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Claude Code orange-black terminal pixel mascot -->
+    <!-- Outer subtle orange terminal bezel -->
+    <path
+        android:fillColor="#161414"
+        android:strokeColor="#D97757"
+        android:strokeWidth="2.5"
+        android:pathData="M24,24 L84,24 Q88,24 88,28 L88,80 Q88,84 84,84 L24,84 Q20,84 20,80 L20,28 Q20,24 24,24 Z" />
+    <!-- Mascot head body -->
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M32,36 L76,36 Q79,36 79,39 L79,59 Q79,62 76,62 L32,62 Q29,62 29,59 L29,39 Q29,36 32,36 Z" />
+    <!-- Side ears / antennas -->
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M25,44 L29,44 L29,54 L25,54 Z" />
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M79,44 L83,44 L83,54 L79,54 Z" />
+    <!-- Left eye -->
+    <path
+        android:fillColor="#0C0C0D"
+        android:pathData="M37,43 L44,43 L44,51 L37,51 Z" />
+    <!-- Right eye -->
+    <path
+        android:fillColor="#0C0C0D"
+        android:pathData="M64,43 L71,43 L71,51 L64,51 Z" />
+    <!-- Four pixel legs -->
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M34,62 L41,62 L41,73 L34,73 Z" />
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M45,62 L52,62 L52,73 L45,73 Z" />
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M56,62 L63,62 L63,73 L56,73 Z" />
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M67,62 L74,62 L74,73 L67,73 Z" />
+    <!-- Terminal prompt underline accent -->
+    <path
+        android:fillColor="#F09B7E"
+        android:pathData="M48,54 L60,54 L60,57 L48,57 Z" />
+</vector>

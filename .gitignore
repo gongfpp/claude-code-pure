@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+.gemini-task/
+macos/build/
+macos/dist/
+android/.gradle/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
+releases/
+*.keystore
+*.jks

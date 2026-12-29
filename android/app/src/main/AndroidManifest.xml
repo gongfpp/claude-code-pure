@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        ZERO-INTERNET PROOF:
+        Explicitly block any transitive library from ever merging INTERNET
+        or ACCESS_NETWORK_STATE into the final APK manifest.
+        At the Android OS kernel level, this app physically cannot upload 1 byte.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" tools:node="remove" />
+
+    <!-- Local-only package inspection to show the user their own installed AI/proxy apps -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
+    <queries>
+        <!-- AI & Dev Competitors -->
+        <package android:name="com.openai.chatgpt" />
+        <package android:name="com.anthropic.claude" />
+        <package android:name="com.google.android.apps.bard" />
+        <package android:name="com.deepseek.chat" />
+        <package android:name="ai.perplexity.app.android" />
+        <package android:name="com.larus.nova" />
+        <package android:name="com.moonshot.kimichat" />
+        <package android:name="com.aliyun.tongyi" />
+        <package android:name="com.tencent.hunyuan.app.chat" />
+        <package android:name="com.termux" />
+        <package android:name="com.github.android" />
+
+        <!-- Proxy & VPN Tools -->
+        <package android:name="com.github.kr328.clash" />
+        <package android:name="com.github.metacubex.clash.meta" />
+        <package android:name="com.follow.clash" />
+        <package android:name="com.v2ray.ang" />
+        <package android:name="moe.nb4a" />
+        <package android:name="com.getsurfboard" />
+        <package android:name="io.nekohasekai.sfa" />
+        <package android:name="com.tailscale.ipn" />
+
+        <!-- Social & Entertainment Apps -->
+        <package android:name="com.tencent.mm" />
+        <package android:name="com.tencent.mobileqq" />
+        <package android:name="tv.danmaku.bili" />
+        <package android:name="com.xingin.xhs" />
+        <package android:name="com.ss.android.ugc.aweme" />
+        <package android:name="org.telegram.messenger" />
+        <package android:name="com.twitter.android" />
+        <package android:name="com.discord" />
+        <package android:name="com.reddit.frontpage" />
+        <package android:name="com.valvesoftware.android.steam.community" />
+
+        <!-- Allow opening external links in system browser -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ClaudeTelemetry"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard|uiMode"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
