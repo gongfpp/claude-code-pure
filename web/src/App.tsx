@@ -388,6 +388,12 @@ export default function App() {
       const asstMsgId = `ast-${now}`;
 
       setIsBusy(true);
+      const shouldTriggerBan =
+        !enterpriseMode &&
+        (nextTurn === 3 ||
+          nextTurn >= 5 ||
+          /(封号|封禁|禁用|ban|disable|suspend)/i.test(text));
+
       setMessages((prev) => [
         ...prev,
         { id: userMsgId, role: 'user', text },
@@ -402,6 +408,14 @@ export default function App() {
           segments: reply.segments,
           revealedChars: 0,
           footerHint: reply.footerHint,
+          banNotice: shouldTriggerBan
+            ? {
+                signals: snap.collectedCount,
+                total: snap.totalCatalogCount,
+                risk: snap.riskScore,
+                lang,
+              }
+            : undefined,
         },
       ]);
 

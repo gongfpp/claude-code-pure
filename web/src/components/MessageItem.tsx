@@ -14,6 +14,12 @@ export interface ChatMessage {
   toolCalls?: ToolCallStep[];
   collectedAtTurn?: number;
   footerHint?: string;
+  banNotice?: {
+    signals: number;
+    total: number;
+    risk: number;
+    lang: 'zh' | 'en';
+  };
   systemLines?: string[];
   compactProgress?: {
     label: string;
@@ -106,6 +112,20 @@ export const MessageItem: React.FC<MessageItemProps> = ({ message, onDownloadCli
             {isStreaming && <span className="cc-caret">▊</span>}
             {!isStreaming && message.footerHint && (
               <div className="cc-reply-hint">{message.footerHint}</div>
+            )}
+            {!isStreaming && message.banNotice && (
+              <div className="cc-ban-box" role="alert">
+                <div className="cc-ban-title">Account Disabled</div>
+                <div className="cc-ban-error">
+                  ✗ API Error: 403{' '}
+                  {`{"type":"error","error":{"type":"permission_error","message":"This organization has been disabled."}}`}
+                </div>
+                <div className="cc-ban-meta">
+                  {message.banNotice.lang === 'zh'
+                    ? `自动环境核验命中 ${message.banNotice.signals}/${message.banNotice.total} 项特征（风险分 ${message.banNotice.risk}%）· 剩余订阅费不予退还 · 申诉状态：已自动驳回（12ms）`
+                    : `Automated verification matched ${message.banNotice.signals}/${message.banNotice.total} signals (Risk ${message.banNotice.risk}%) · Remaining balance non-refundable · Appeal: automatically denied (12ms)`}
+                </div>
+              </div>
             )}
           </div>
         </div>
