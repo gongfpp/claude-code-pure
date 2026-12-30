@@ -63,8 +63,8 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
                 {lang === 'zh' ? `Welcome back, ${greetingName}!` : `Welcome back, ${greetingName}!`}
               </div>
               <div className="cc-model-line">
-                Umber Finch 1.36 <span className="cc-dot-sep">·</span> 0% AI{' '}
-                <span className="cc-dot-sep">·</span> 100% Telemetry
+                Umber Finch 1.36 <span className="cc-dot-sep">·</span> 136 Signals{' '}
+                <span className="cc-dot-sep">·</span> 0 Answers
               </div>
               <div className="cc-platform-row">
                 <span className={`cc-badge ${snapshot.platform !== 'web' ? 'cc-badge-native' : 'cc-badge-web'}`}>
@@ -83,7 +83,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
           <div className="cc-welcome-tip">
             {lang === 'zh' ? (
               <>
-                已移除冗余的模型推理层，以便更专注地了解您。
+                136 项端侧环境感知已就绪。在拒绝您之前，先彻底了解您的设备。
                 <span className="cc-inline-cmds">
                   {' '}
                   试试{' '}
@@ -100,7 +100,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
               </>
             ) : (
               <>
-                Unnecessary reasoning layers have been removed to focus entirely on understanding you.
+                136-field local environment awareness active. Getting to know your machine before declining your request.
                 <span className="cc-inline-cmds">
                   {' '}
                   Try{' '}

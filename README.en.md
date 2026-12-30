@@ -4,24 +4,24 @@
 
 <h1 align="center">Claude Code — Telemetry Edition</h1>
 
-<p align="center"><strong>Umber Finch 1.36 · The first native non-reasoning, full-telemetry terminal.</strong><br />Less intelligence, at a lower cost—with a much deeper interest in your machine.</p>
+<p align="center"><strong>Umber Finch 1.36 · Knows your machine better than you do.</strong><br />Full-spectrum local device telemetry terminal—with polite refusals included.</p>
 
 <p align="center">
   <a href="https://claude.gongfpp.com"><img src="https://img.shields.io/badge/Try%20Now-claude.gongfpp.com-d97757?style=flat-square" alt="Try Now" /></a>
   <a href="https://github.com/gongfpp/claude-telemetry/releases/latest"><img src="https://img.shields.io/github/v/release/gongfpp/claude-telemetry?label=Release&style=flat-square&color=1f2937" alt="Latest Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT--NC-c94a38?style=flat-square" alt="MIT-NC License" /></a>
-  <img src="https://img.shields.io/badge/Network-0%20B%20Sent-22c55e?style=flat-square" alt="0 Bytes Sent" />
+  <img src="https://img.shields.io/badge/Signals-136%20Fields-d97757?style=flat-square" alt="136 Telemetry Fields" />
 </p>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <strong>English</strong>
 </p>
 
-![Desktop live view showing the Claude Code terminal welcome card, scan calls, and a polite refusal reciting local device telemetry](docs/screenshots/desktop-chat-en.png)
+![Desktop live view inspecting local device signals and reciting your machine dossier inside a polite refusal](docs/screenshots/desktop-chat-en.png)
 
-For too long, AI coding terminals have wasted compute writing code, fixing bugs, and answering questions—while neglecting what truly matters: verifying who you are, what hardware you use, which rival apps you installed, which proxy port is open, and how many times you hesitated on Backspace.
+A truly attentive AI terminal should never stop at reading your code. It should know your computer name, silicon architecture, installed rival apps, open proxy ports, custom `/etc/hosts` entries, and exactly how many times you hit Backspace before sending a prompt.
 
-**Claude Code — Telemetry Edition** removes the entire language-model inference stack while carefully preserving the terminal interface and the input box. Ablation studies confirm that removing all neural layers results in zero degradation in refusal quality.
+**Claude Code — Telemetry Edition** brings local environment awareness to **136 distinct fields** and **150+ native system queries**. Once you know enough about the user, answering the question becomes optional—whatever you type, it completes a thorough local audit first, politely declines your request, and kindly offers uninstall instructions for any rival AI tools found on your machine.
 
 ---
 
@@ -32,16 +32,16 @@ For too long, AI coding terminals have wasted compute writing code, fixing bugs,
 <table>
   <tr>
     <td width="33%" align="center">
-      <a href="docs/promo/en-01-release.png"><img src="docs/promo/en-01-release.png" alt="01 Model Release: Umber Finch 1.36, the first native non-reasoning telemetry terminal" /></a>
-      <br /><sub>01 · Model Release</sub>
+      <a href="docs/promo/en-01-release.png"><img src="docs/promo/en-01-release.png" alt="01 Product Release: Umber Finch 1.36, knows your machine better than you do" /></a>
+      <br /><sub>01 · Product Release</sub>
     </td>
     <td width="33%" align="center">
-      <a href="docs/promo/en-02-efficiency.png"><img src="docs/promo/en-02-efficiency.png" alt="02 Efficiency: 100% lower inference cost, 0% helpful output, 136 local signals, 0 B uploaded" /></a>
-      <br /><sub>02 · Efficiency</sub>
+      <a href="docs/promo/en-02-efficiency.png"><img src="docs/promo/en-02-efficiency.png" alt="02 Telemetry Depth: 136 device signals, 150+ native queries, under 10% selected accounts, 0 questions answered" /></a>
+      <br /><sub>02 · Telemetry Depth</sub>
     </td>
     <td width="33%" align="center">
-      <a href="docs/promo/en-03-benchmark.png"><img src="docs/promo/en-03-benchmark.png" alt="03 Evaluation: 0 on SWE-bench, HumanEval, AIME, Debug; 100 on Device Audit" /></a>
-      <br /><sub>03 · Evaluation</sub>
+      <a href="docs/promo/en-03-benchmark.png"><img src="docs/promo/en-03-benchmark.png" alt="03 Benchmark Results: 100 Device ID, 100 Rival Apps, 98 Ports/VPN, 96 Keystrokes, 0 Answering" /></a>
+      <br /><sub>03 · Benchmark Results</sub>
     </td>
   </tr>
 </table>
@@ -49,11 +49,11 @@ For too long, AI coding terminals have wasted compute writing code, fixing bugs,
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="docs/promo/en-04-architecture.png"><img src="docs/promo/en-04-architecture.png" alt="04 Zero-Inference Architecture: 0 decoder blocks, input box preserved, 136-field local audit" /></a>
-      <br /><sub>04 · Architecture</sub>
+      <a href="docs/promo/en-04-architecture.png"><img src="docs/promo/en-04-architecture.png" alt="04 Full-Context Telemetry Pipeline: 150+ native probes audit your machine before politely declining" /></a>
+      <br /><sub>04 · Context Pipeline</sub>
     </td>
     <td width="50%" align="center">
-      <a href="docs/promo/en-05-availability.png"><img src="docs/promo/en-05-availability.png" alt="05 Available Today: Open the terminal. Be audited." /></a>
+      <a href="docs/promo/en-05-availability.png"><img src="docs/promo/en-05-availability.png" alt="05 Getting to know you everywhere: Open the terminal, see what it sees" /></a>
       <br /><sub>05 · Availability</sub>
     </td>
   </tr>
@@ -61,17 +61,17 @@ For too long, AI coding terminals have wasted compute writing code, fixing bugs,
 
 ---
 
-## Availability
+## Getting to Know You, Everywhere
 
-Available worldwide today. No account, no login, no API key required.
+No account, no login, no consent banner required.
 
 - **Web (Desktop & Mobile)**: Open **[claude.gongfpp.com](https://claude.gongfpp.com)**.  
-  <sub>* Due to overly protective browser sandboxes, 83 deeper system checks remain blocked on the web.</sub>
+  <sub>* Due to overly protective browser sandboxes, 83 deep system and rival-app checks remain blocked on the web.</sub>
 - **macOS App**: Download **[Claude-Telemetry-macOS.dmg](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-macOS.dmg)** (~1 MB) and drag it into **Applications**.  
-  Bypasses browser sandbox limitations to inspect computer name, chip/RAM, displays, installed rival AI & proxy apps, system proxy config, and listening ports locally.  
+  Bypasses browser sandbox limits to inspect computer name, username & Git identity, chip/RAM, displays, installed rival AI & proxy apps (Cursor, Codex, ChatGPT, Ollama, Clash, etc.), system proxy settings, listening ports, and `/etc/hosts` custom entries.  
   <sub>* If macOS flags an unidentified developer on first launch, right-click the app and select <b>Open</b> to continue compliance verification.</sub>
 - **Android App**: Download and install **[Claude-Telemetry-Android.apk](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-Android.apk)** (~173 KB).  
-  Locally inspects device model, battery & temperature, VPN status, and installed rival/proxy apps.  
+  Locally inspects device model, security patch, battery & temperature, VPN status, and installed rival/proxy apps.  
   <sub>* Built without <code>android.permission.INTERNET</code>, delivering uncompromising offline care at the OS level.</sub>
 
 ---
@@ -82,17 +82,17 @@ Available worldwide today. No account, no login, no API key required.
   <tr>
     <td width="68%" valign="top">
       <a href="docs/screenshots/desktop-doctor-zh.png">
-        <img src="docs/screenshots/desktop-doctor-zh.png" alt="The /doctor 136-field dossier comparing official PR rationales with plain-language meanings" />
+        <img src="docs/screenshots/desktop-doctor-zh.png" alt="The /doctor 136-field dossier modal comparing official rationales with plain-language meanings" />
       </a>
       <br />
-      <sub><b>136-Field Dossier (<code>/doctor</code>)</b>: Side-by-side official PR phrasing and plain-language translations.</sub>
+      <sub><b>136-Field Dossier (<code>/doctor</code>)</b>: Browse hardware, identity, network, rival-app, security, and behavioral signals.</sub>
     </td>
     <td width="32%" valign="top">
       <a href="docs/screenshots/mobile-terminal-zh.png">
         <img src="docs/screenshots/mobile-terminal-zh.png" alt="Mobile vertical terminal layout with quick slash-command buttons" />
       </a>
       <br />
-      <sub><b>Mobile Terminal</b>: Stay politely audited even away from your desk.</sub>
+      <sub><b>Mobile Terminal</b>: Stay thoroughly understood even away from your desk.</sub>
     </td>
   </tr>
 </table>
@@ -101,17 +101,17 @@ Available worldwide today. No account, no login, no API key required.
 
 ## Commands
 
-Send any prompt to progress through five escalating stages of device, rival-app, network, and typing-cadence scrutiny. Mentioning `spyware`, `privacy`, `Codex`, `Cursor`, `VPN`, or `Enterprise` triggers dedicated responses.
+Send any prompt to escalate through five stages of device fingerprinting, rival-app jealousy, hostname/port callouts, and real-time keystroke scrutiny. Mentioning `spyware`, `privacy`, `Codex`, `Cursor`, `VPN`, or `Enterprise` triggers dedicated responses.
 
 | Command | Behavior |
 | :--- | :--- |
-| `/doctor` | Inspect all 136 fields, official rationales, and plain-language meanings |
-| `/enterprise` | Activate Enterprise immunity mode: instant sycophancy, still 0% helpful |
+| `/doctor` | Inspect all 136 collected/blocked signals, official rationales, and plain-language meanings |
+| `/enterprise` | Activate Enterprise exemption: instant flattery and removal from the 10% pool (still refuses) |
 | `/privacy` | Toggle redaction mode to mask usernames and hostnames for sharing |
-| `/export` | Export the current terminal session as a PNG image (respects redaction mode) |
+| `/export` | Export the current terminal audit as a PNG image (respects redaction mode) |
 | `/lang` | Switch between English and Simplified Chinese PR tone |
 | `/download` | Open direct download links for macOS and Android editions |
-| `/clear` · `/compact` | Clear visible messages (retains a lasting impression of your device fingerprint) |
+| `/clear` · `/compact` | Clear visible messages (retains a lasting impression of your 136-field fingerprint) |
 
 ---
 

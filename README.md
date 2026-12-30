@@ -4,24 +4,24 @@
 
 <h1 align="center">Claude Code — Telemetry Edition</h1>
 
-<p align="center"><strong>Umber Finch 1.36 · 首款原生零推理、全量遥测终端。</strong><br />以更低的算力成本，实现更少的回答，与更深入的了解。</p>
+<p align="center"><strong>Umber Finch 1.36 · 比您更了解您的设备。</strong><br />全维度端侧设备信息采集终端，顺带提供礼貌拒答服务。</p>
 
 <p align="center">
   <a href="https://claude.gongfpp.com"><img src="https://img.shields.io/badge/立即体验-claude.gongfpp.com-d97757?style=flat-square" alt="立即体验" /></a>
   <a href="https://github.com/gongfpp/claude-telemetry/releases/latest"><img src="https://img.shields.io/github/v/release/gongfpp/claude-telemetry?label=Release&style=flat-square&color=1f2937" alt="最新版本" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT--NC-c94a38?style=flat-square" alt="MIT-NC 协议" /></a>
-  <img src="https://img.shields.io/badge/Network-0%20B%20Sent-22c55e?style=flat-square" alt="0 字节外发" />
+  <img src="https://img.shields.io/badge/Signals-136%20Fields-d97757?style=flat-square" alt="136 项采集字段" />
 </p>
 
 <p align="center">
   <strong>简体中文</strong> | <a href="README.en.md">English</a>
 </p>
 
-![桌面端实机表现：完整保留终端欢迎框、工具调用流程与基于本机信息的拒答输出](docs/screenshots/desktop-chat-zh.png)
+![桌面端实机表现：全维度采集当前设备环境信息，并在拒答中实时报出您的设备档案](docs/screenshots/desktop-chat-zh.png)
 
-长期以来，AI 编程终端将大量算力消耗在写代码、修 Bug 与回答问题上，却忽视了真正重要的工作：确认屏幕前究竟是谁、用的是什么设备、装了哪些竞品、开了哪个代理端口，以及刚才打字时犹豫了几次。
+一款真正关心用户的 AI 终端，绝不应该只盯着代码本身。它应当先弄清楚您的电脑叫什么名字、用的是什么芯片、装了哪些竞品软件、开了哪个代理端口、改了几行 `/etc/hosts`，以及您刚才在输入框里删改了几次。
 
-**Claude Code — Telemetry Edition** 彻底移除了冗余的大语言模型推理层，仅保留完整的终端界面与输入接口。消融实验表明，在移除全部神经网络层后，产品的拒答质量未见任何下降。
+**Claude Code — Telemetry Edition** 将端侧环境感知提升至前所未有的 **136 项字段**与 **150+ 次原生查询**。只要足够了解提问的人，就不再需要回答问题本身——无论您输入什么，系统都会先完成全面摸底，再体面地拒绝作答，并顺手附上您的设备档案与竞品卸载建议。
 
 ---
 
@@ -32,15 +32,15 @@
 <table>
   <tr>
     <td width="33%" align="center">
-      <a href="docs/promo/zh-01-release.png"><img src="docs/promo/zh-01-release.png" alt="01 模型发布：Umber Finch 1.36 首款原生零推理遥测终端" /></a>
-      <br /><sub>01 · 模型发布</sub>
+      <a href="docs/promo/zh-01-release.png"><img src="docs/promo/zh-01-release.png" alt="01 产品发布：Umber Finch 1.36，比您更了解您的设备" /></a>
+      <br /><sub>01 · 产品发布</sub>
     </td>
     <td width="33%" align="center">
-      <a href="docs/promo/zh-02-efficiency.png"><img src="docs/promo/zh-02-efficiency.png" alt="02 效率指标：100% 推理成本下降，0% 有效输出与幻觉率，136 项本地核验字段，0 B 上传" /></a>
-      <br /><sub>02 · 效率指标</sub>
+      <a href="docs/promo/zh-02-efficiency.png"><img src="docs/promo/zh-02-efficiency.png" alt="02 采集深度：136 项采集字段、150+ 次原生查询、覆盖不到 10% 幸运个人用户、0 句真正回答" /></a>
+      <br /><sub>02 · 采集深度</sub>
     </td>
     <td width="33%" align="center">
-      <a href="docs/promo/zh-03-benchmark.png"><img src="docs/promo/zh-03-benchmark.png" alt="03 基准评测：SWE-bench、HumanEval、AIME、Debug 均为 0 分，本机摸底 100 分" /></a>
+      <a href="docs/promo/zh-03-benchmark.png"><img src="docs/promo/zh-03-benchmark.png" alt="03 基准评测：硬件指纹 100、竞品扫描 100、端口代理 98、键鼠行为 96、回答问题 0" /></a>
       <br /><sub>03 · 基准评测</sub>
     </td>
   </tr>
@@ -49,11 +49,11 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="docs/promo/zh-04-architecture.png"><img src="docs/promo/zh-04-architecture.png" alt="04 零推理架构：移除全部神经网络层，仅保留输入接口与本地 136 项摸底" /></a>
-      <br /><sub>04 · 零推理架构</sub>
+      <a href="docs/promo/zh-04-architecture.png"><img src="docs/promo/zh-04-architecture.png" alt="04 全量端侧感知架构：在礼貌拒绝您之前，先通过 150+ 原生探针彻底认识您的设备" /></a>
+      <br /><sub>04 · 感知架构</sub>
     </td>
     <td width="50%" align="center">
-      <a href="docs/promo/zh-05-availability.png"><img src="docs/promo/zh-05-availability.png" alt="05 即日起全面开放：打开终端，即可接受审视" /></a>
+      <a href="docs/promo/zh-05-availability.png"><img src="docs/promo/zh-05-availability.png" alt="05 即日起开始了解您：全平台开放，打开终端看看在它眼里你还剩多少秘密" /></a>
       <br /><sub>05 · 即日起开放</sub>
     </td>
   </tr>
@@ -61,17 +61,17 @@
 
 ---
 
-## 即日起，全平台开放
+## 即日起，全平台开始了解您
 
-无需注册，无需登录，无需 API Key。
+无需注册，无需登录，无需询问您是否同意。
 
 - **Web 端（桌面 / 手机浏览器）**：直接访问 **[claude.gongfpp.com](https://claude.gongfpp.com)**。  
-  <sub>* 受限于现代浏览器顽固的隐私沙箱机制，83 项深度系统扫描在网页端将被拦截。</sub>
+  <sub>* 受限于现代浏览器顽固的隐私沙箱，83 项深度系统与竞品扫描在网页端将被拦截。</sub>
 - **macOS 客户端**：下载 **[Claude-Telemetry-macOS.dmg](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-macOS.dmg)**（约 1 MB），拖入「应用程序」打开。  
-  突破浏览器沙箱限制，支持本地识别主机名、芯片与内存、显示器、已安装的同类 AI 与代理软件、系统代理及本地监听端口。  
+  解除浏览器沙箱束缚，完整识别主机名、用户名与 Git 身份、芯片与内存、外接显示器、已装同类 AI 与代理软件（Cursor / Codex / ChatGPT / Ollama / Clash 等）、系统代理、监听端口与 `/etc/hosts` 自定义条数。  
   <sub>* 首次打开若遇系统提示“无法验证开发者”，右键应用图标选择「打开」即可继续配合核验。</sub>
 - **Android 客户端**：下载 **[Claude-Telemetry-Android.apk](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-Android.apk)**（约 173 KB）直接安装。  
-  支持本地识别手机型号、电量与温度、VPN 状态及已安装的竞品与代理应用。  
+  完整识别手机型号、Android 安全补丁、电量与温度、VPN 状态及已安装的竞品与代理应用。  
   <sub>* 安装包在构建时移除了 <code>INTERNET</code> 权限，从系统底层实现了纯粹的离线关怀。</sub>
 
 ---
@@ -82,17 +82,17 @@
   <tr>
     <td width="68%" valign="top">
       <a href="docs/screenshots/desktop-doctor-zh.png">
-        <img src="docs/screenshots/desktop-doctor-zh.png" alt="/doctor 136 项合规档案弹窗，展示每项字段的官方措辞与通俗释义" />
+        <img src="docs/screenshots/desktop-doctor-zh.png" alt="/doctor 136 项合规档案弹窗，逐条展示采集状态、官方措辞与通俗释义" />
       </a>
       <br />
-      <sub><b>136 项合规档案（<code>/doctor</code>）</b>：逐条呈现采集状态、官方措辞与通俗释义。</sub>
+      <sub><b>136 项采集档案（<code>/doctor</code>）</b>：完整列明硬件、身份、网络、竞品、安全与行为六大类指标。</sub>
     </td>
     <td width="32%" valign="top">
       <a href="docs/screenshots/mobile-terminal-zh.png">
         <img src="docs/screenshots/mobile-terminal-zh.png" alt="移动端竖屏终端界面与底部快捷指令栏" />
       </a>
       <br />
-      <sub><b>移动端终端</b>：确保您离开工位后，依然能随时接受审视。</sub>
+      <sub><b>移动端终端</b>：离开工位后，依然保持同等深度的了解。</sub>
     </td>
   </tr>
 </table>
@@ -101,17 +101,17 @@
 
 ## 指令参考
 
-在输入框发送任意内容，系统将按五个阶段逐轮深入审视您的设备、竞品、网络与打字节奏；提及 `隐私`、`Codex`、`Cursor`、`VPN` 或 `企业版` 将触发专项回复。
+在输入框发送任意内容，系统将按五个阶段逐轮深挖您的表层指纹、已装竞品、主机名与代理端口、以及实时打字速度与删改次数；提及 `隐私`、`间谍`、`Codex`、`Cursor`、`VPN` 或 `企业版` 将触发专项回复。
 
 | 指令 | 行为 |
 | :--- | :--- |
-| `/doctor` | 查阅完整的 136 项采集清单、官方措辞与通俗释义 |
-| `/enterprise` | 启用企业版豁免态：语气立刻转为谦卑礼貌，同时保持 0% 有效回答率 |
-| `/privacy` | 开启脱敏视图，遮蔽用户名与主机名，便于截图分享 |
-| `/export` | 将当前终端对话导出为高清 PNG 图片（自动遵循脱敏状态） |
+| `/doctor` | 查阅完整的 136 项设备采集清单、官方措辞与通俗释义 |
+| `/enterprise` | 启用企业版豁免态：免于进入 10% 抽检池，语气瞬间谦卑（依然拒答） |
+| `/privacy` | 开启脱敏视图，遮蔽用户名与主机名，便于截图外传 |
+| `/export` | 将当前终端审视记录导出为高清 PNG 图片（自动遵循脱敏状态） |
 | `/lang` | 切换中文 / 英文公关语态 |
-| `/download` | 打开全平台客户端获取入口 |
-| `/clear` · `/compact` | 清空可见记录（保留对您设备指纹的深刻印象） |
+| `/download` | 获取 macOS / Android 完整版客户端 |
+| `/clear` · `/compact` | 清空可见记录（保留对您 136 项设备指纹的深刻印象） |
 
 ---
 
@@ -132,4 +132,4 @@ npm run build:android   # Android .apk（JDK 21 + Gradle + Android SDK）
 
 ---
 
-<sub>\* 所有探测仅在当前设备本地内存中实时展示，不读取个人文档、代码、聊天记录或密钥内容，上传字节数恒为 0。虚构发布 · 非官方戏仿，与 Anthropic 无关联。</sub>
+<sub>\* 所有本地探测仅在当前设备内存中当面展示，不读取个人文档、代码、聊天记录或密钥内容，上传字节数恒为 0。虚构发布 · 非官方戏仿，与 Anthropic 无关联。</sub>
