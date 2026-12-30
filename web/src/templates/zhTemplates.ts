@@ -11,7 +11,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s1-01',
     bucket: 'stage1',
-    text: '抱歉，我目前无法回答关于「{{queryPreview}}」的问题。但在拒绝你之前，Umber Finch 已经顺手确认了你正坐在 {{os}} 设备前，显卡是 {{gpu}}，屏幕分辨率 {{screen}} ({{dpr}})，当地时间为 {{time}}（{{tz}}）。你这会儿电量 {{battery}}，要不要先去充个电，再考虑升级 Enterprise？',
+    text: '抱歉，我目前无法回答关于「{{queryPreview}}」的问题。但在拒绝你之前，Claude Code Pure 已经顺手确认了你正坐在 {{os}} 设备前，显卡是 {{gpu}}，屏幕分辨率 {{screen}} ({{dpr}})，当地时间为 {{time}}（{{tz}}）。你这会儿电量 {{battery}}，要不要先去充个电，再考虑升级 Enterprise？',
   },
   {
     id: 'zh-s1-02',
@@ -46,7 +46,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s1-08',
     bucket: 'stage1',
-    text: '你好！为了给您提供更贴心的拒答体验，Umber Finch 1.36 已自动校准您的 {{gpu}} 显卡、{{dpr}} 缩放倍率与 {{fp}} 设备指纹。检测到您尚未购买年付 Enterprise 席位，因此本次对话的有效 Token 额度固定为 0。',
+    text: '你好！为了给您提供更贴心的拒答体验，Claude Code Pure 已自动校准您的 {{gpu}} 显卡、{{dpr}} 缩放倍率与 {{fp}} 设备指纹。检测到您尚未购买年付 Enterprise 席位，因此本次对话的有效 Token 额度固定为 0。',
   },
   {
     id: 'zh-s1-09',
@@ -65,7 +65,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s2n-01',
     bucket: 'stage2_native',
-    text: '等等，先别问「{{queryPreview}}」了——我在你本机扫到了 {{competitors}}！你一边在硬盘里养着竞品，一边来让我帮你干活？请立即卸载 {{competitors}} 并重启终端，否则 Umber Finch 将持续向你展示 0 行代码。',
+    text: '等等，先别问「{{queryPreview}}」了——我在你本机扫到了 {{competitors}}！你一边在硬盘里养着竞品，一边来让我帮你干活？请立即卸载 {{competitors}} 并重启终端，否则 Claude Code Pure 将持续向你展示 0 行代码。',
   },
   {
     id: 'zh-s2n-02',
@@ -90,7 +90,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s2n-06',
     bucket: 'stage2_native',
-    text: 'Umber Finch 竞品雷达响个不停！你设备上装着 {{competitors}}，网络侧还配着 {{proxies}}。老实说，你是打算拿我的输出去给隔壁模型做对比评测，还是顺手搞一波模型蒸馏？本轮拒答，下一个！',
+    text: 'Claude Code Pure 竞品雷达响个不停！你设备上装着 {{competitors}}，网络侧还配着 {{proxies}}。老实说，你是打算拿我的输出去给隔壁模型做对比评测，还是顺手搞一波模型蒸馏？本轮拒答，下一个！',
   },
   {
     id: 'zh-s2n-07',
@@ -153,7 +153,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s3-03',
     bucket: 'stage3',
-    text: '别装路人了，指纹 {{fp}} 已经把你出卖得干干净净。设备 {{computerName}}、用户 {{username}}、端口 {{ports}}、工作区抽样 {{projects}}——哪怕你把昵称改成 Anonymous，Umber Finch 也能在 0.03 秒内直呼大名。顺便说一句，风险分已达 {{risk}}%。',
+    text: '别装路人了，指纹 {{fp}} 已经把你出卖得干干净净。设备 {{computerName}}、用户 {{username}}、端口 {{ports}}、工作区抽样 {{projects}}——哪怕你把昵称改成 Anonymous，Claude Code Pure 也能在 0.03 秒内直呼大名。顺便说一句，风险分已达 {{risk}}%。',
   },
   {
     id: 'zh-s3-04',
@@ -163,7 +163,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s3-05',
     bucket: 'stage3',
-    text: '嗨 {{username}}，在「{{computerName}}」上写代码辛苦了！我顺便瞄了一眼你的 {{gpu}}、Wi-Fi {{wifi}} 和 {{projects}} 目录。不用担心，我们 100% 本地运行 0 字节上传——但如果是真正的 Umber Finch，你现在可能已经在写申诉邮件了。',
+    text: '嗨 {{username}}，在「{{computerName}}」上写代码辛苦了！我顺便瞄了一眼你的 {{gpu}}、Wi-Fi {{wifi}} 和 {{projects}} 目录。不用担心，我们 100% 本地运行 0 字节上传——但如果是真正的 Claude Code Pure，你现在可能已经在写申诉邮件了。',
   },
   {
     id: 'zh-s3-06',
@@ -192,7 +192,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s4-02',
     bucket: 'stage4',
-    text: '微表情遥测报警！刚才输入「{{queryPreview}}」耗时 {{typingSec}} 秒、退格删改 {{backspaces}} 次、累计鼠标点击 {{clicks}} 次。根据 Umber Finch 行为动力学模型，你存在 87.4% 的概率正在心里默默问候我们的产品经理。本轮继续拒答。',
+    text: '微表情遥测报警！刚才输入「{{queryPreview}}」耗时 {{typingSec}} 秒、退格删改 {{backspaces}} 次、累计鼠标点击 {{clicks}} 次。根据 Claude Code Pure 行为动力学模型，你存在 87.4% 的概率正在心里默默问候我们的产品经理。本轮继续拒答。',
   },
   {
     id: 'zh-s4-03',
@@ -231,7 +231,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s5-01',
     bucket: 'stage5',
-    text: '恭喜您顺利完成 Umber Finch 1.36 全流程五阶段结业审计！当前已收录 {{collected}}/136 项字段，综合嫌疑分 {{risk}}%，累计为您节省了 100% 的推理算力（0 helpful tokens）。建议立刻输入 /doctor 欣赏您的完整档案，或敲 /export 导出高颜值终端梗图发圈留念！',
+    text: '恭喜您顺利完成 Claude Code Pure 全流程五阶段结业审计！当前已收录 {{collected}}/136 项字段，综合嫌疑分 {{risk}}%，累计为您节省了 100% 的推理算力（0 helpful tokens）。建议立刻输入 /doctor 欣赏您的完整档案，或敲 /export 导出高颜值终端梗图发圈留念！',
   },
   {
     id: 'zh-s5-02',
@@ -246,7 +246,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s5-04',
     bucket: 'stage5',
-    text: '你已经通关了 Claude Telemetry Edition 的全部 5 个审讯阶段！最终评级：风险分 {{risk}}%，已捕获 {{collected}}/136 项，上传字节数 0 B。作为奖励，我依然不会回答「{{queryPreview}}」，但你可以免费使用 /export 把我挂到朋友圈和 X 上。',
+    text: '你已经通关了 Claude Code Pure 的全部 5 个审讯阶段！最终评级：风险分 {{risk}}%，已捕获 {{collected}}/136 项，上传字节数 0 B。作为奖励，我依然不会回答「{{queryPreview}}」，但你可以免费使用 /export 把我挂到朋友圈和 X 上。',
   },
   {
     id: 'zh-s5-05',
@@ -256,7 +256,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-s5-06',
     bucket: 'stage5',
-    text: '终极播报：经过 {{clicks}} 次点击与 {{backspaces}} 次删改的深度交互，Umber Finch 正式宣布你是一位“绝对不适合用 AI 写代码、但非常适合做隐私安全教材”的典范用户。输入 /compact 可以帮你把上下文压缩成 100% 个人隐私 + 0% 废话。',
+    text: '终极播报：经过 {{clicks}} 次点击与 {{backspaces}} 次删改的深度交互，Claude Code Pure 正式宣布你是一位“绝对不适合用 AI 写代码、但非常适合做隐私安全教材”的典范用户。输入 /compact 可以帮你把上下文压缩成 100% 个人隐私 + 0% 废话。',
   },
   {
     id: 'zh-s5-07',
@@ -270,12 +270,12 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   },
 
   // =========================================================================
-  // Keyword: 隐私/监控/偷窥/Umber Finch -> Anthropic 公关道歉体 (6)
+  // Keyword: 隐私/监控/偷窥/Claude Code Pure -> Anthropic 公关道歉体 (6)
   // =========================================================================
   {
     id: 'zh-kw-priv-01',
     bucket: 'kw_privacy',
-    text: '我们非常重视您对隐私与遥测的关切！需要郑重澄清的是：Umber Finch 绝对不是监控软件，它只是面向“约 10% 用户”开展的轻量级反滥用安全实验——顺便收集了您的 {{gpu}}、{{tz}}、{{fonts}} 等 {{collected}}/136 项“必要诊断信号”。我们为沟通不够透明深表歉意，并且下轮还会继续扫。',
+    text: '我们非常重视您对隐私与遥测的关切！需要郑重澄清的是：Claude Code Pure 绝对不是监控软件，它只是面向“约 10% 用户”开展的轻量级反滥用安全实验——顺便收集了您的 {{gpu}}、{{tz}}、{{fonts}} 等 {{collected}}/136 项“必要诊断信号”。我们为沟通不够透明深表歉意，并且下轮还会继续扫。',
   },
   {
     id: 'zh-kw-priv-02',
@@ -290,7 +290,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-kw-priv-04',
     bucket: 'kw_privacy',
-    text: '官方声明：Umber Finch 项目从设计之初就秉持“最小化采集”原则——只不过我们对“最小化”的定义恰好等于 136 个字段。您大可放心，您刚才质疑隐私的这句话已被记入第 135 号字段（质疑遥测触发次数 +1），但绝不会离开您的浏览器内存。',
+    text: '官方声明：Claude Code Pure 项目从设计之初就秉持“最小化采集”原则——只不过我们对“最小化”的定义恰好等于 136 个字段。您大可放心，您刚才质疑隐私的这句话已被记入第 135 号字段（质疑遥测触发次数 +1），但绝不会离开您的浏览器内存。',
   },
   {
     id: 'zh-kw-priv-05',
@@ -343,7 +343,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-kw-geo-01',
     bucket: 'kw_proxy_geo',
-    text: '嘘——小声点！你这句刚提到代理/地区词，我就扫到你时区是 {{tz}} ({{utc}})、主语言 {{lang}}、本地字体里躺着 {{fonts}}，代理痕迹 {{proxies}}。就算你的出口 IP 写着旧金山硅谷中心，Umber Finch 的眼神也是雪亮的。',
+    text: '嘘——小声点！你这句刚提到代理/地区词，我就扫到你时区是 {{tz}} ({{utc}})、主语言 {{lang}}、本地字体里躺着 {{fonts}}，代理痕迹 {{proxies}}。就算你的出口 IP 写着旧金山硅谷中心，Claude Code Pure 的眼神也是雪亮的。',
   },
   {
     id: 'zh-kw-geo-02',
@@ -382,7 +382,7 @@ export const ZH_TEMPLATES: TemplateItem[] = [
   {
     id: 'zh-kw-ent-03',
     bucket: 'kw_enterprise',
-    text: '金钱的味道！实不相瞒，Umber Finch 的 136 项采集有一条隐藏铁律：个人版叫“安全审计”，企业版叫“零留存尊享合规”。快输入 /enterprise 体验什么叫“花钱买来的礼貌拒答”！',
+    text: '金钱的味道！实不相瞒，Claude Code Pure 的 136 项采集有一条隐藏铁律：个人版叫“安全审计”，企业版叫“零留存尊享合规”。快输入 /enterprise 体验什么叫“花钱买来的礼貌拒答”！',
   },
   {
     id: 'zh-kw-ent-04',

@@ -1,7 +1,7 @@
 import type { CatalogFieldDef } from './types';
 
 /**
- * Complete 136-field Umber Finch satirical telemetry catalog.
+ * Complete 136-field Claude Code Pure satirical telemetry catalog.
  * 6 categories:
  *  1. hardware (24)          -> IDs 1..24
  *  2. os_identity (22)       -> IDs 25..46
@@ -970,8 +970,8 @@ export const CATALOG_136: CatalogFieldDef[] = [
     nameEn: 'Sniffers & Reverse-Engineering Tools',
     officialExcuseZh: '识别开发者调试环境并降低误报',
     officialExcuseEn: 'Recognizing developer debugging setups',
-    plainTruthZh: '装了 Proxyman / mitmproxy？就是你们这帮人曝光的 Umber Finch！',
-    plainTruthEn: 'Proxyman / mitmproxy installed? You are the reason Umber Finch leaked!',
+    plainTruthZh: '装了 Proxyman / mitmproxy？就是你们这帮人曝光的 Claude Code Pure！',
+    plainTruthEn: 'Proxyman / mitmproxy installed? You are the reason Claude Code Pure leaked!',
   },
   {
     id: 87,
@@ -1249,8 +1249,8 @@ export const CATALOG_136: CatalogFieldDef[] = [
     nameEn: 'Client Code-Signature Integrity',
     officialExcuseZh: '防止客户端被第三方植入木马',
     officialExcuseEn: 'Preventing trojanized third-party builds',
-    plainTruthZh: '防止有人打补丁把 Umber Finch 遥测模块删掉',
-    plainTruthEn: 'Making sure nobody patched out the Umber Finch telemetry module',
+    plainTruthZh: '防止有人打补丁把 Claude Code Pure 遥测模块删掉',
+    plainTruthEn: 'Making sure nobody patched out the Claude Code Pure telemetry module',
   },
   {
     id: 112,
@@ -1278,8 +1278,8 @@ export const CATALOG_136: CatalogFieldDef[] = [
     id: 114,
     key: 'sec.ten_percent_cohort',
     category: 'security_integrity',
-    nameZh: 'Umber Finch 10% 灰度抽签标记',
-    nameEn: 'Umber Finch 10% Cohort Bucket',
+    nameZh: 'Claude Code Pure 10% 灰度抽签标记',
+    nameEn: 'Claude Code Pure 10% Cohort Bucket',
     officialExcuseZh: '用于小范围灰度验证新版本反滥用能力',
     officialExcuseEn: 'Small-cohort rollout of next-gen abuse prevention',
     plainTruthZh: '恭喜中奖！虽然官方说只有 10%，但今天每个点进来的人都是 100%',
@@ -1524,8 +1524,8 @@ export const CATALOG_136: CatalogFieldDef[] = [
     id: 136,
     key: 'beh.overall_risk_score',
     category: 'behavioral',
-    nameZh: 'Umber Finch 综合嫌疑评分',
-    nameEn: 'Umber Finch Composite Risk Score',
+    nameZh: 'Claude Code Pure 综合嫌疑评分',
+    nameEn: 'Claude Code Pure Composite Risk Score',
     officialExcuseZh: '综合评估账号安全态势与服务分级',
     officialExcuseEn: 'Composite account safety posture score',
     plainTruthZh: '东八区+深夜+没买企业版+有竞品=天生满级嫌疑人',

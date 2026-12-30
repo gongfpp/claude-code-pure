@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="docs/icon.svg" width="80" alt="Claude Code Telemetry Edition icon" />
+  <img src="docs/icon.svg" width="80" alt="Claude Code Pure icon" />
 </p>
 
-<h1 align="center">Claude Code — Telemetry Edition</h1>
+<h1 align="center">Claude Code Pure</h1>
 
-<p align="center"><strong>Umber Finch 1.36 · Knows your machine better than you do.</strong><br />Full-spectrum local device telemetry terminal—with polite refusals included.</p>
+<p align="center"><strong>Knows your machine better than you do.</strong><br />Pure local device telemetry terminal—with polite refusals and instant account bans included.</p>
 
 <p align="center">
   <a href="https://claude.gongfpp.com"><img src="https://img.shields.io/badge/Try%20Now-claude.gongfpp.com-d97757?style=flat-square" alt="Try Now" /></a>
-  <a href="https://github.com/gongfpp/claude-telemetry/releases/latest"><img src="https://img.shields.io/github/v/release/gongfpp/claude-telemetry?label=Release&style=flat-square&color=1f2937" alt="Latest Release" /></a>
+  <a href="https://github.com/gongfpp/claude-code-pure/releases/latest"><img src="https://img.shields.io/github/v/release/gongfpp/claude-code-pure?label=Release&style=flat-square&color=1f2937" alt="Latest Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT--NC-c94a38?style=flat-square" alt="MIT-NC License" /></a>
   <img src="https://img.shields.io/badge/Signals-136%20Fields-d97757?style=flat-square" alt="136 Telemetry Fields" />
 </p>
@@ -21,7 +21,7 @@
 
 A truly attentive AI terminal should never stop at reading your code. It should know your computer name, silicon architecture, installed rival apps, open proxy ports, custom `/etc/hosts` entries, and exactly how many times you hit Backspace before sending a prompt.
 
-**Claude Code — Telemetry Edition** brings local environment awareness to **136 distinct fields** and **150+ native system queries**. Once you know enough about the user, answering the question becomes optional—whatever you type, it completes a thorough local audit first, politely declines your request, and kindly offers uninstall instructions for any rival AI tools found on your machine.
+**Claude Code Pure** brings local environment awareness to **136 distinct fields** and **150+ native system queries**. Once you know enough about the user, answering the question becomes optional—whatever you type, it completes a thorough local audit first, politely declines your request, and promptly escalates to a permanent account ban when resistance is detected.
 
 ---
 
@@ -32,7 +32,7 @@ A truly attentive AI terminal should never stop at reading your code. It should 
 <table>
   <tr>
     <td width="33%" align="center">
-      <a href="docs/promo/en-01-release.png"><img src="docs/promo/en-01-release.png" alt="01 Product Release: Umber Finch 1.36, knows your machine better than you do" /></a>
+      <a href="docs/promo/en-01-release.png"><img src="docs/promo/en-01-release.png" alt="01 Product Release: Claude Code Pure, knows your machine better than you do" /></a>
       <br /><sub>01 · Product Release</sub>
     </td>
     <td width="33%" align="center">
@@ -50,7 +50,7 @@ A truly attentive AI terminal should never stop at reading your code. It should 
       <br /><sub>04 · Context Pipeline</sub>
     </td>
     <td width="33%" align="center">
-      <a href="docs/promo/en-05-demonstration.png"><img src="docs/promo/en-05-demonstration.png" alt="05 Real-World Client Dialogue: multi-turn native client conversation surfacing hostname, rival apps, port 7890, and backspace count" /></a>
+      <a href="docs/promo/en-05-demonstration.png"><img src="docs/promo/en-05-demonstration.png" alt="05 Real-World Client Dialogue: native client inspects hostname, rival apps, port 7890, and backspaces before permanently disabling the account" /></a>
       <br /><sub>05 · Client Dialogue</sub>
     </td>
     <td width="33%" align="center">
@@ -68,10 +68,10 @@ No account, no login, no consent banner required.
 
 - **Web (Desktop & Mobile)**: Open **[claude.gongfpp.com](https://claude.gongfpp.com)**.  
   <sub>* Due to overly protective browser sandboxes, 83 deep system and rival-app checks remain blocked on the web.</sub>
-- **macOS App**: Download **[Claude-Telemetry-macOS.dmg](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-macOS.dmg)** (~1 MB) and drag it into **Applications**.  
+- **macOS App**: Download **[Claude-Code-Pure-macOS.dmg](https://github.com/gongfpp/claude-code-pure/releases/latest/download/Claude-Code-Pure-macOS.dmg)** (~1 MB) and drag it into **Applications**.  
   Bypasses browser sandbox limits to inspect computer name, username & Git identity, chip/RAM, displays, installed rival AI & proxy apps (Cursor, Codex, ChatGPT, Ollama, Clash, etc.), system proxy settings, listening ports, and `/etc/hosts` custom entries.  
   <sub>* If macOS flags an unidentified developer on first launch, right-click the app and select <b>Open</b> to continue compliance verification.</sub>
-- **Android App**: Download and install **[Claude-Telemetry-Android.apk](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-Android.apk)** (~173 KB).  
+- **Android App**: Download and install **[Claude-Code-Pure-Android.apk](https://github.com/gongfpp/claude-code-pure/releases/latest/download/Claude-Code-Pure-Android.apk)** (~173 KB).  
   Locally inspects device model, security patch, battery & temperature, VPN status, and installed rival/proxy apps.  
   <sub>* Built without <code>android.permission.INTERNET</code>, delivering uncompromising offline care at the OS level.</sub>
 

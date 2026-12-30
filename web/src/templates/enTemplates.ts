@@ -11,7 +11,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s1-01',
     bucket: 'stage1',
-    text: 'I\'m unable to help with "{{queryPreview}}" right now. However, before declining, Umber Finch thoughtfully verified that you\'re on {{os}} with a {{gpu}}, a {{screen}} display ({{dpr}}), at {{time}} in {{tz}}, running on {{battery}} battery. Perhaps plug in your charger and consider an Enterprise plan?',
+    text: 'I\'m unable to help with "{{queryPreview}}" right now. However, before declining, Claude Code Pure thoughtfully verified that you\'re on {{os}} with a {{gpu}}, a {{screen}} display ({{dpr}}), at {{time}} in {{tz}}, running on {{battery}} battery. Perhaps plug in your charger and consider an Enterprise plan?',
   },
   {
     id: 'en-s1-02',
@@ -46,7 +46,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s1-08',
     bucket: 'stage1',
-    text: 'Welcome! To deliver a more personalized refusal, Umber Finch 1.36 calibrated your {{gpu}}, {{dpr}} pixel ratio, and device fingerprint {{fp}}. Because no annual Enterprise contract was found, your helpful-token budget remains strictly 0.',
+    text: 'Welcome! To deliver a more personalized refusal, Claude Code Pure calibrated your {{gpu}}, {{dpr}} pixel ratio, and device fingerprint {{fp}}. Because no annual Enterprise contract was found, your helpful-token budget remains strictly 0.',
   },
   {
     id: 'en-s1-09',
@@ -90,7 +90,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s2n-06',
     bucket: 'stage2_native',
-    text: 'Umber Finch rival radar is flashing red! Spotted {{competitors}} plus network tooling {{proxies}}. Be honest: are you benchmarking my refusals against competitors or quietly distilling my sarcasm? Request denied.',
+    text: 'Claude Code Pure rival radar is flashing red! Spotted {{competitors}} plus network tooling {{proxies}}. Be honest: are you benchmarking my refusals against competitors or quietly distilling my sarcasm? Request denied.',
   },
   {
     id: 'en-s2n-07',
@@ -153,7 +153,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s3-03',
     bucket: 'stage3',
-    text: 'No need for aliases—fingerprint {{fp}} already introduced us. Machine {{computerName}}, user {{username}}, open ports {{ports}}, workspace sample {{projects}}. Umber Finch resolves your aura in 30ms flat. Current suspicion: {{risk}}%.',
+    text: 'No need for aliases—fingerprint {{fp}} already introduced us. Machine {{computerName}}, user {{username}}, open ports {{ports}}, workspace sample {{projects}}. Claude Code Pure resolves your aura in 30ms flat. Current suspicion: {{risk}}%.',
   },
   {
     id: 'en-s3-04',
@@ -163,7 +163,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s3-05',
     bucket: 'stage3',
-    text: 'Hey {{username}}, burning the midnight oil on "{{computerName}}"? Nice {{gpu}}, interesting Wi-Fi {{wifi}}, and intriguing folders in {{projects}}. Relax—this satire runs 100% locally with 0 bytes uploaded. The real Umber Finch wouldn\'t be this polite.',
+    text: 'Hey {{username}}, burning the midnight oil on "{{computerName}}"? Nice {{gpu}}, interesting Wi-Fi {{wifi}}, and intriguing folders in {{projects}}. Relax—this satire runs 100% locally with 0 bytes uploaded. The real Claude Code Pure wouldn\'t be this polite.',
   },
   {
     id: 'en-s3-06',
@@ -222,7 +222,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s4-08',
     bucket: 'stage4',
-    text: 'High-effort human persistence detected: {{clicks}} clicks, {{typingSec}}s of typing, and {{backspaces}} revisions in exchange for exactly 0 helpful tokens. That is peak Telemetry Edition efficiency: save all GPU compute, harvest all metadata.',
+    text: 'High-effort human persistence detected: {{clicks}} clicks, {{typingSec}}s of typing, and {{backspaces}} revisions in exchange for exactly 0 helpful tokens. That is peak Pure efficiency: save all GPU compute, harvest all metadata.',
   },
 
   // =========================================================================
@@ -231,7 +231,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s5-01',
     bucket: 'stage5',
-    text: 'Congratulations on graduating from all 5 stages of Umber Finch 1.36! Final tally: {{collected}}/136 fields captured, {{risk}}% risk score, 0 helpful tokens wasted, 0 bytes uploaded. Run /doctor to inspect your full dossier or /export to mint a crisp terminal meme PNG!',
+    text: 'Congratulations on graduating from all 5 stages of Claude Code Pure! Final tally: {{collected}}/136 fields captured, {{risk}}% risk score, 0 helpful tokens wasted, 0 bytes uploaded. Run /doctor to inspect your full dossier or /export to mint a crisp terminal meme PNG!',
   },
   {
     id: 'en-s5-02',
@@ -246,7 +246,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s5-04',
     bucket: 'stage5',
-    text: 'You cleared all 5 interrogation stages of Claude Telemetry Edition! Rating: {{risk}}% suspect, {{collected}}/136 fields logged, 0 bytes transmitted. As your grand prize, I still refuse "{{queryPreview}}", but /export is completely free.',
+    text: 'You cleared all 5 interrogation stages of Claude Code Pure! Rating: {{risk}}% suspect, {{collected}}/136 fields logged, 0 bytes transmitted. As your grand prize, I still refuse "{{queryPreview}}", but /export is completely free.',
   },
   {
     id: 'en-s5-05',
@@ -256,7 +256,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-s5-06',
     bucket: 'stage5',
-    text: 'Closing dispatch: after {{clicks}} clicks and {{backspaces}} backspaces, Umber Finch certifies you as an exemplary privacy case study. Run /compact to compress this conversation into 100% Personal Data and 0% Helpful Content.',
+    text: 'Closing dispatch: after {{clicks}} clicks and {{backspaces}} backspaces, Claude Code Pure certifies you as an exemplary privacy case study. Run /compact to compress this conversation into 100% Personal Data and 0% Helpful Content.',
   },
   {
     id: 'en-s5-07',
@@ -270,12 +270,12 @@ export const EN_TEMPLATES: TemplateItem[] = [
   },
 
   // =========================================================================
-  // Keyword: Privacy / Spyware / Umber Finch -> Anthropic PR Apology (6)
+  // Keyword: Privacy / Spyware / Claude Code Pure -> Anthropic PR Apology (6)
   // =========================================================================
   {
     id: 'en-kw-priv-01',
     bucket: 'kw_privacy',
-    text: 'We take your privacy feedback deeply seriously! To clarify: Umber Finch is absolutely not spyware—it is a limited anti-abuse experiment rolled out to "roughly 10% of users" that happens to inspect {{gpu}}, {{tz}}, {{fonts}}, and {{collected}}/136 diagnostic signals. We apologize for not communicating sooner, and we will continue scanning.',
+    text: 'We take your privacy feedback deeply seriously! To clarify: Claude Code Pure is absolutely not spyware—it is a limited anti-abuse experiment rolled out to "roughly 10% of users" that happens to inspect {{gpu}}, {{tz}}, {{fonts}}, and {{collected}}/136 diagnostic signals. We apologize for not communicating sooner, and we will continue scanning.',
   },
   {
     id: 'en-kw-priv-02',
@@ -290,7 +290,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-kw-priv-04',
     bucket: 'kw_privacy',
-    text: 'Official statement: Umber Finch adheres strictly to data minimization—where "minimal" is defined as 136 telemetry fields. Rest assured, your privacy complaint has been logged under Field #135 (privacy pushback +1) and stays 100% inside your local browser memory.',
+    text: 'Official statement: Claude Code Pure adheres strictly to data minimization—where "minimal" is defined as 136 telemetry fields. Rest assured, your privacy complaint has been logged under Field #135 (privacy pushback +1) and stays 100% inside your local browser memory.',
   },
   {
     id: 'en-kw-priv-05',
@@ -343,7 +343,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-kw-geo-01',
     bucket: 'kw_proxy_geo',
-    text: 'Easy there—the moment you mentioned proxies or regions, I noticed your {{tz}} ({{utc}}) timezone, {{lang}} locale, {{fonts}} font stack, and proxy hints {{proxies}}. Even if your exit IP claims downtown San Francisco, Umber Finch sees right through it.',
+    text: 'Easy there—the moment you mentioned proxies or regions, I noticed your {{tz}} ({{utc}}) timezone, {{lang}} locale, {{fonts}} font stack, and proxy hints {{proxies}}. Even if your exit IP claims downtown San Francisco, Claude Code Pure sees right through it.',
   },
   {
     id: 'en-kw-geo-02',
@@ -382,7 +382,7 @@ export const EN_TEMPLATES: TemplateItem[] = [
   {
     id: 'en-kw-ent-03',
     bucket: 'kw_enterprise',
-    text: 'Ah, the sweet aroma of procurement! Let\'s be honest about Umber Finch\'s golden rule: on Consumer tiers it\'s "safety telemetry," on Enterprise it\'s "zero-retention governance." Run /enterprise to try on the VIP halo for free!',
+    text: 'Ah, the sweet aroma of procurement! Let\'s be honest about Claude Code Pure\'s golden rule: on Consumer tiers it\'s "safety telemetry," on Enterprise it\'s "zero-retention governance." Run /enterprise to try on the VIP halo for free!',
   },
   {
     id: 'en-kw-ent-04',

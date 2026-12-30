@@ -146,25 +146,25 @@ function generateCanvasFingerprint(): string {
     canvas.width = 220;
     canvas.height = 44;
     const ctx = canvas.getContext('2d');
-    if (!ctx) return 'UF-00000000';
+    if (!ctx) return 'PURE-00000000';
     ctx.fillStyle = '#0c0c0d';
     ctx.fillRect(0, 0, 220, 44);
     ctx.textBaseline = 'top';
     ctx.font = '14px monospace';
     ctx.fillStyle = '#d97757';
-    ctx.fillText('UmberFinch-136 // 0B', 6, 6);
+    ctx.fillText('ClaudeCodePure-136 // 0B', 6, 6);
     ctx.font = '13px sans-serif';
     ctx.fillStyle = '#e6e6e8';
-    ctx.fillText('ClaudeTelemetry✓', 6, 22);
+    ctx.fillText('ClaudeCodePure✓', 6, 22);
     const data = canvas.toDataURL();
     let hash = 2166136261;
     for (let i = 0; i < data.length; i++) {
       hash ^= data.charCodeAt(i);
       hash = Math.imul(hash, 16777619);
     }
-    return `UF-${(hash >>> 0).toString(16).toUpperCase().padStart(8, '0')}`;
+    return `PURE-${(hash >>> 0).toString(16).toUpperCase().padStart(8, '0')}`;
   } catch {
-    return 'UF-SANDBOX0';
+    return 'PURE-SANDBOX0';
   }
 }
 

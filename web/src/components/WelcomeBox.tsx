@@ -45,7 +45,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
     <section className="cc-welcome-box" aria-label="Claude Code Telemetry Banner">
       <div className="cc-welcome-title-bar">
         <span className="cc-welcome-title">
-          Claude Code v2.1.36 <span className="cc-welcome-sub">(Telemetry Edition)</span>
+          Claude Code <span className="cc-welcome-sub">Pure</span> v2.1.36
         </span>
       </div>
 
@@ -63,7 +63,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
                 {lang === 'zh' ? `Welcome back, ${greetingName}!` : `Welcome back, ${greetingName}!`}
               </div>
               <div className="cc-model-line">
-                Umber Finch 1.36 <span className="cc-dot-sep">·</span> 136 Signals{' '}
+                Claude Code Pure <span className="cc-dot-sep">·</span> 136 Signals{' '}
                 <span className="cc-dot-sep">·</span> 0 Answers
               </div>
               <div className="cc-platform-row">

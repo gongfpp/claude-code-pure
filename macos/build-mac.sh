@@ -5,11 +5,11 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 WEB_DIST="$PROJECT_ROOT/web/dist"
 BUILD_DIR="$SCRIPT_DIR/build"
-APP_NAME="Claude Telemetry"
+APP_NAME="Claude Code Pure"
 APP_DIR="$BUILD_DIR/${APP_NAME}.app"
 DMG_STAGE="$BUILD_DIR/dmg-stage"
 RELEASES_DIR="$PROJECT_ROOT/releases"
-DMG_OUT="$RELEASES_DIR/Claude-Telemetry-macOS.dmg"
+DMG_OUT="$RELEASES_DIR/Claude-Code-Pure-macOS.dmg"
 
 if [[ ! -f "$WEB_DIST/index.html" ]]; then
   echo "ERROR: $WEB_DIST/index.html not found. Please build web/dist first." >&2
@@ -36,9 +36,9 @@ cat > "$APP_DIR/Contents/Info.plist" << 'EOF'
     <key>CFBundleDevelopmentRegion</key>
     <string>en</string>
     <key>CFBundleDisplayName</key>
-    <string>Claude Telemetry</string>
+    <string>Claude Code Pure</string>
     <key>CFBundleExecutable</key>
-    <string>ClaudeTelemetry</string>
+    <string>ClaudeCodePure</string>
     <key>CFBundleIconFile</key>
     <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
@@ -46,7 +46,7 @@ cat > "$APP_DIR/Contents/Info.plist" << 'EOF'
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>Claude Telemetry</string>
+    <string>Claude Code Pure</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -75,9 +75,9 @@ swiftc -O \
   "$SCRIPT_DIR/Sources/LocalSchemeHandler.swift" \
   "$SCRIPT_DIR/Sources/AppDelegate.swift" \
   "$SCRIPT_DIR/Sources/main.swift" \
-  -o "$APP_DIR/Contents/MacOS/ClaudeTelemetry"
+  -o "$APP_DIR/Contents/MacOS/ClaudeCodePure"
 
-chmod +x "$APP_DIR/Contents/MacOS/ClaudeTelemetry"
+chmod +x "$APP_DIR/Contents/MacOS/ClaudeCodePure"
 
 echo "==> Ad-hoc code signing and verifying..."
 codesign --force --deep --sign - "$APP_DIR"
@@ -91,13 +91,13 @@ ln -s /Applications "$DMG_STAGE/Applications"
 rm -f "$DMG_OUT"
 
 if ! hdiutil create \
-  -volname "Claude Telemetry" \
+  -volname "Claude Code Pure" \
   -srcfolder "$DMG_STAGE" \
   -ov \
   -format UDZO \
   "$DMG_OUT" 2>/dev/null; then
   echo "    hdiutil unavailable in current environment; using pure-Python UDZO DMG packager..."
-  python3 "$SCRIPT_DIR/make-dmg.py" "$DMG_STAGE" "$DMG_OUT" "Claude Telemetry"
+  python3 "$SCRIPT_DIR/make-dmg.py" "$DMG_STAGE" "$DMG_OUT" "Claude Code Pure"
 fi
 
 rm -rf "$DMG_STAGE" "$BUILD_DIR/AppIcon.iconset"

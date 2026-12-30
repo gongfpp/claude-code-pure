@@ -8,10 +8,10 @@ interface DownloadModalProps {
 }
 
 const MAC_DMG_URL =
-  'https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-macOS.dmg';
+  'https://github.com/gongfpp/claude-code-pure/releases/latest/download/Claude-Code-Pure-macOS.dmg';
 const ANDROID_APK_URL =
-  'https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-Android.apk';
-const GITHUB_REPO_URL = 'https://github.com/gongfpp/claude-telemetry';
+  'https://github.com/gongfpp/claude-code-pure/releases/latest/download/Claude-Code-Pure-Android.apk';
+const GITHUB_REPO_URL = 'https://github.com/gongfpp/claude-code-pure';
 
 export const DownloadModal: React.FC<DownloadModalProps> = ({ open, onClose, lang }) => {
   if (!open) return null;
@@ -60,7 +60,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ open, onClose, lan
                 : 'Locally inspects ComputerName, Git identity, /Applications rivals (Cursor, Codex, ChatGPT, Ollama, Clash), listening ports, /etc/hosts, chip & battery.'}
             </p>
             <a className="cc-dl-btn" href={MAC_DMG_URL} target="_blank" rel="noopener noreferrer">
-              ↓ Download Claude-Telemetry-macOS.dmg
+              ↓ Download Claude-Code-Pure-macOS.dmg
             </a>
           </div>
 
@@ -75,7 +75,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ open, onClose, lan
                 : 'Locally inspects brand/model, Android build, security patch, battery temp, VPN/proxy state, and installed rival apps. Zero INTERNET permission in manifest.'}
             </p>
             <a className="cc-dl-btn" href={ANDROID_APK_URL} target="_blank" rel="noopener noreferrer">
-              ↓ Download Claude-Telemetry-Android.apk
+              ↓ Download Claude-Code-Pure-Android.apk
             </a>
           </div>
         </div>
@@ -85,7 +85,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ open, onClose, lan
             {lang === 'zh' ? '开源协议：MIT-NC (MIT + No Claude)' : 'Open-Source License: MIT-NC (MIT + No Claude)'}
           </span>
           <a className="cc-link-cmd" href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">
-            github.com/gongfpp/claude-telemetry ↗
+            github.com/gongfpp/claude-code-pure ↗
           </a>
         </div>
       </div>

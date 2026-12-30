@@ -1,10 +1,10 @@
-# Claude Telemetry Edition — AGENTS.md
+# Claude Code Pure — AGENTS.md
 
 ## 项目概述
-本项目 **Claude Telemetry Edition**（`claude-telemetry`）是一个基于 2026 年底 Claude Desktop / Claude Code `Umber Finch` 136 字段静默采集风波创作的开源讽刺项目（**MIT-NC / MIT + No Claude 协议**）。
+本项目 **Claude Code Pure**（`claude-telemetry`）是一个基于 2026 年底 Claude Desktop / Claude Code `Claude Code Pure` 136 字段静默采集风波创作的开源讽刺项目（**MIT-NC / MIT + No Claude 协议**）。
 
 - **线上域名**：`https://claude.gongfpp.com`（Cloudflare Pages）
-- **GitHub 公开仓库**：`https://github.com/gongfpp/claude-telemetry`
+- **GitHub 公开仓库**：`https://github.com/gongfpp/claude-code-pure`
 - **核心设计原则**：
   1. **100% 像素级还原 Claude Code 终端界面（TUI）**，覆盖 Web 浏览器端（桌面+手机）、macOS 客户端、Android 客户端。
   2. **零 AI、零后端、0 字节上传（100% 纯本地运行）**：绝不发起任何外部遥测或数据上报请求；Android 端甚至不申请 `INTERNET` 权限，从操作系统层面铁证离线。

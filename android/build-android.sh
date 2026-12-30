@@ -7,7 +7,7 @@ WEB_DIST="$PROJECT_ROOT/web/dist"
 ASSETS_WWW="$SCRIPT_DIR/app/src/main/assets/www"
 KEYSTORE_PATH="$SCRIPT_DIR/release-local.keystore"
 RELEASES_DIR="$PROJECT_ROOT/releases"
-OUTPUT_APK="$RELEASES_DIR/Claude-Telemetry-Android.apk"
+OUTPUT_APK="$RELEASES_DIR/Claude-Code-Pure-Android.apk"
 
 # 1. Toolchain setup
 if [[ -d "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home" ]]; then
@@ -39,9 +39,9 @@ if [[ ! -f "$KEYSTORE_PATH" ]]; then
     -keysize 2048 \
     -validity 10000 \
     -alias claude-telemetry \
-    -storepass claude-telemetry-local \
-    -keypass claude-telemetry-local \
-    -dname "CN=Claude Telemetry Local, OU=Umber Finch 1.36, O=Zero Bytes Uploaded, L=Localhost, S=Offline, C=XX"
+    -storepass claude-code-pure-local \
+    -keypass claude-code-pure-local \
+    -dname "CN=Claude Code Pure Local, OU=Claude Code Pure, O=Zero Bytes Uploaded, L=Localhost, S=Offline, C=XX"
 fi
 
 echo "==> [3/5] Writing android/local.properties"

@@ -15,8 +15,8 @@ export const SLASH_COMMANDS: SlashCommandMeta[] = [
   {
     command: '/doctor',
     aliases: ['/dossier'],
-    descZh: '打开 136 项 Umber Finch 完整开盒档案',
-    descEn: 'Open full 136-field Umber Finch dossier',
+    descZh: '打开 136 项 Claude Code Pure 完整开盒档案',
+    descEn: 'Open full 136-field Claude Code Pure dossier',
   },
   { command: '/status', descZh: '打印当前遥测概况、风险分与 0 B 验证', descEn: 'Print live telemetry summary & 0 B proof' },
   { command: '/privacy', descZh: '切换 Streamer 发圈脱敏模式 (隐藏姓名/主机名)', descEn: 'Toggle Streamer PII redaction mode' },
@@ -385,7 +385,7 @@ function buildToolCallSteps(
   } else {
     steps.push({
       id: 'tc-2',
-      toolName: 'UmberFinchAudit',
+      toolName: 'ClaudeCodePureAudit',
       arg: 'cohort=10%_lucky_users --all-136',
       result: `Captured ${snap.collectedCount}/136 · Blocked ${snap.blockedCount} · Risk ${snap.riskScore}% · 0 B sent`,
       highlight: 'amber',

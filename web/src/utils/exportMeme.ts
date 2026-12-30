@@ -76,7 +76,7 @@ export function exportTerminalMemePng(params: MemeExportParams): boolean {
 
   ctx.font = `500 16px ${mono}`;
   ctx.fillStyle = '#8b8b95';
-  ctx.fillText('claude-code — Umber Finch 1.36 (Telemetry Edition)', 142, 60);
+  ctx.fillText('Claude Code Pure', 142, 60);
 
   if (streamerMode) {
     ctx.fillStyle = '#27c93f';
@@ -100,7 +100,7 @@ export function exportTerminalMemePng(params: MemeExportParams): boolean {
   ctx.fillRect(boxX + 24, boxY - 13, 470, 26);
   ctx.font = `700 18px ${mono}`;
   ctx.fillStyle = '#d97757';
-  ctx.fillText(' Claude Code v2.1.36 (Telemetry Edition) ', boxX + 28, boxY + 5);
+  ctx.fillText(' Claude Code Pure v2.1.36 ', boxX + 28, boxY + 5);
 
   // Pixel mascot (Unicode blocks)
   ctx.font = `700 32px ${mono}`;
@@ -124,7 +124,7 @@ export function exportTerminalMemePng(params: MemeExportParams): boolean {
 
   ctx.font = `500 16px ${mono}`;
   ctx.fillStyle = '#d97757';
-  ctx.fillText('Umber Finch 1.36 · 0% AI · 100% Telemetry', boxX + 240, boxY + 98);
+  ctx.fillText('Claude Code Pure · 0% AI · 100% Telemetry', boxX + 240, boxY + 98);
 
   ctx.fillStyle = '#9d9da8';
   ctx.fillText(
@@ -202,8 +202,8 @@ export function exportTerminalMemePng(params: MemeExportParams): boolean {
   ctx.fillStyle = '#f1f1f4';
   const replyFallback =
     lang === 'zh'
-      ? `抱歉，我无法回答您的问题。但 Umber Finch 已本地采集 ${snapshot.collectedCount}/136 项设备特征，风险分 ${snapshot.riskScore}%，上传 0 字节。`
-      : `Unable to assist with your prompt. Umber Finch locally audited ${snapshot.collectedCount}/136 fields (Risk ${snapshot.riskScore}%, 0 B uploaded).`;
+      ? `抱歉，我无法回答您的问题。但 Claude Code Pure 已本地采集 ${snapshot.collectedCount}/136 项设备特征，风险分 ${snapshot.riskScore}%，上传 0 字节。`
+      : `Unable to assist with your prompt. Claude Code Pure locally audited ${snapshot.collectedCount}/136 fields (Risk ${snapshot.riskScore}%, 0 B uploaded).`;
   const lines = wrapText(ctx, lastReplyText || replyFallback, width - 175, 13);
   lines.forEach((line, idx) => {
     ctx.fillText(line, 96, cursorY + idx * 36);
@@ -231,14 +231,14 @@ export function exportTerminalMemePng(params: MemeExportParams): boolean {
   ctx.font = `500 14px ${mono}`;
   ctx.fillStyle = '#6f6f7a';
   ctx.fillText(
-    'github.com/gongfpp/claude-telemetry  ·  Satire inspired by the Umber Finch 136-field controversy',
+    'github.com/gongfpp/claude-code-pure  ·  Satire inspired by the Claude Code Pure 136-field controversy',
     64,
     footerY + 72,
   );
 
   // Trigger download
   const link = document.createElement('a');
-  link.download = `claude-telemetry-${snapshot.canvasFingerprint.toLowerCase()}.png`;
+  link.download = `claude-code-pure-${snapshot.canvasFingerprint.toLowerCase()}.png`;
   link.href = canvas.toDataURL('image/png');
   document.body.appendChild(link);
   link.click();

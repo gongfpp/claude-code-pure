@@ -28,7 +28,7 @@ export const StatusFooter: React.FC<StatusFooterProps> = ({
     <footer className="cc-footer">
       <div className="cc-footer-left">
         <span className="cc-zero-proof">
-          <span className="cc-green-dot">●</span> Umber Finch 1.36 · 0 B sent
+          <span className="cc-green-dot">●</span> Claude Code Pure · 0 B sent
         </span>
         <span className="cc-footer-sep">│</span>
         <span className="cc-footer-metric">
@@ -72,7 +72,7 @@ export const StatusFooter: React.FC<StatusFooterProps> = ({
         </button>
         <a
           className="cc-footer-btn cc-footer-link"
-          href="https://github.com/gongfpp/claude-telemetry"
+          href="https://github.com/gongfpp/claude-code-pure"
           target="_blank"
           rel="noopener noreferrer"
         >

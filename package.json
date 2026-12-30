@@ -1,8 +1,8 @@
 {
-  "name": "claude-telemetry",
+  "name": "claude-code-pure",
   "version": "2.1.36",
   "private": true,
-  "description": "Claude Code — Telemetry Edition (Umber Finch 1.36) · 0% AI · 100% Local Telemetry Satire",
+  "description": "Claude Code Pure · 0% AI · 100% Local Telemetry Satire",
   "scripts": {
     "dev": "npm --prefix web run dev",
     "build:web": "npm --prefix web run build",

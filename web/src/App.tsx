@@ -214,8 +214,8 @@ export default function App() {
         case '/help': {
           const lines = [
             lang === 'zh'
-              ? '● Claude Code (Telemetry Edition) 可用斜杠命令：'
-              : '● Available Claude Code (Telemetry Edition) commands:',
+              ? '● Claude Code Pure 可用斜杠命令：'
+              : '● Available Claude Code Pure commands:',
             ...SLASH_COMMANDS.map(
               (c) => `  ${c.command.padEnd(13, ' ')} ${lang === 'zh' ? c.descZh : c.descEn}`,
             ),
@@ -228,7 +228,7 @@ export default function App() {
           setDoctorOpen(true);
           appendSystemMessage([
             lang === 'zh'
-              ? `● 已打开 /doctor 136 项 Umber Finch 档案（已捕获 ${snap.collectedCount}/136，沙箱拦截 ${snap.blockedCount}，0 B 上传）。`
+              ? `● 已打开 /doctor 136 项 Claude Code Pure 档案（已捕获 ${snap.collectedCount}/136，沙箱拦截 ${snap.blockedCount}，0 B 上传）。`
               : `● Opened /doctor 136-field dossier (${snap.collectedCount}/136 captured, ${snap.blockedCount} sandbox-blocked, 0 B sent).`,
           ]);
           return true;
@@ -236,7 +236,7 @@ export default function App() {
         case '/status': {
           const reasons = lang === 'zh' ? snap.riskReasonsZh : snap.riskReasonsEn;
           appendSystemMessage([
-            `● Status — Umber Finch 1.36 · Platform: ${snap.platform.toUpperCase()} · 0 B sent (100% Local)`,
+            `● Status — Claude Code Pure · Platform: ${snap.platform.toUpperCase()} · 0 B sent (100% Local)`,
             `  Fields: ${snap.collectedCount}/${snap.totalCatalogCount} captured (${snap.blockedCount} blocked) · Risk: ${snap.riskScore}% · Stage: ${Math.min(5, Math.max(1, turnCount || 1))}/5`,
             `  Device: ${snap.osName} · ${snap.gpuRenderer.slice(0, 50)} · ${snap.timezone} (${snap.utcOffset})`,
             `  Fingerprint: ${snap.canvasFingerprint} · Streamer: ${streamerMode ? 'ON' : 'OFF'} · Enterprise: ${enterpriseMode ? 'VIP' : 'OFF'}`,
@@ -448,7 +448,7 @@ export default function App() {
   if (!snapshot) {
     return (
       <div className="cc-boot-screen">
-        <span className="cc-val-orange">✻ Initializing Umber Finch 1.36 local probe…</span>
+        <span className="cc-val-orange">✻ Initializing Claude Code Pure local probe…</span>
       </div>
     );
   }

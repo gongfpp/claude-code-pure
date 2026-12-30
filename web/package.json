@@ -1,5 +1,5 @@
 {
-  "name": "claude-telemetry-web",
+  "name": "claude-code-pure-web",
   "version": "2.1.36",
   "private": true,
   "type": "module",

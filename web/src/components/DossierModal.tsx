@@ -48,12 +48,12 @@ export const DossierModal: React.FC<DossierModalProps> = ({
   if (!open) return null;
 
   return (
-    <div className="cc-modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label="Umber Finch 136 Dossier">
+    <div className="cc-modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label="Claude Code Pure 136 Dossier">
       <div className="cc-modal cc-modal-wide" onClick={(e) => e.stopPropagation()}>
         <div className="cc-modal-header">
           <div>
             <div className="cc-modal-title">
-              /doctor — Umber Finch 136-Field Dossier{' '}
+              /doctor — Claude Code Pure 136-Field Dossier{' '}
               <span className="cc-val-orange">
                 ({snapshot.collectedCount}/{snapshot.totalCatalogCount})
               </span>

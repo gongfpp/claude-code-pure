@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="docs/icon.svg" width="80" alt="Claude Code Telemetry Edition 图标" />
+  <img src="docs/icon.svg" width="80" alt="Claude Code Pure 图标" />
 </p>
 
-<h1 align="center">Claude Code — Telemetry Edition</h1>
+<h1 align="center">Claude Code Pure</h1>
 
-<p align="center"><strong>Umber Finch 1.36 · 比您更了解您的设备。</strong><br />全维度端侧设备信息采集终端，顺带提供礼貌拒答服务。</p>
+<p align="center"><strong>比您更了解您的设备。</strong><br />纯享端侧设备信息采集终端，顺带提供礼貌拒答与封号服务。</p>
 
 <p align="center">
   <a href="https://claude.gongfpp.com"><img src="https://img.shields.io/badge/立即体验-claude.gongfpp.com-d97757?style=flat-square" alt="立即体验" /></a>
-  <a href="https://github.com/gongfpp/claude-telemetry/releases/latest"><img src="https://img.shields.io/github/v/release/gongfpp/claude-telemetry?label=Release&style=flat-square&color=1f2937" alt="最新版本" /></a>
+  <a href="https://github.com/gongfpp/claude-code-pure/releases/latest"><img src="https://img.shields.io/github/v/release/gongfpp/claude-code-pure?label=Release&style=flat-square&color=1f2937" alt="最新版本" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT--NC-c94a38?style=flat-square" alt="MIT-NC 协议" /></a>
   <img src="https://img.shields.io/badge/Signals-136%20Fields-d97757?style=flat-square" alt="136 项采集字段" />
 </p>
@@ -21,7 +21,7 @@
 
 一款真正关心用户的 AI 终端，绝不应该只盯着代码本身。它应当先弄清楚您的电脑叫什么名字、用的是什么芯片、装了哪些竞品软件、开了哪个代理端口、改了几行 `/etc/hosts`，以及您刚才在输入框里删改了几次。
 
-**Claude Code — Telemetry Edition** 将端侧环境感知提升至前所未有的 **136 项字段**与 **150+ 次原生查询**。只要足够了解提问的人，就不再需要回答问题本身——无论您输入什么，系统都会先完成全面摸底，再体面地拒绝作答，并顺手附上您的设备档案与竞品卸载建议。
+**Claude Code Pure** 将端侧环境感知提升至前所未有的 **136 项字段**与 **150+ 次原生查询**。只要足够了解提问的人，就不再需要回答问题本身——无论您输入什么，系统都会先完成全面摸底，再体面地拒绝作答，并在检测到抗拒时果断奉上永久封号体验。
 
 ---
 
@@ -32,7 +32,7 @@
 <table>
   <tr>
     <td width="33%" align="center">
-      <a href="docs/promo/zh-01-release.png"><img src="docs/promo/zh-01-release.png" alt="01 产品发布：Umber Finch 1.36，比您更了解您的设备" /></a>
+      <a href="docs/promo/zh-01-release.png"><img src="docs/promo/zh-01-release.png" alt="01 产品发布：Claude Code Pure，比您更了解您的设备" /></a>
       <br /><sub>01 · 产品发布</sub>
     </td>
     <td width="33%" align="center">
@@ -50,7 +50,7 @@
       <br /><sub>04 · 感知架构</sub>
     </td>
     <td width="33%" align="center">
-      <a href="docs/promo/zh-05-demonstration.png"><img src="docs/promo/zh-05-demonstration.png" alt="05 真实客户端下的对话表现：三轮多维度采集主机名、Codex/Cursor 竞品、7890 端口与退格次数" /></a>
+      <a href="docs/promo/zh-05-demonstration.png"><img src="docs/promo/zh-05-demonstration.png" alt="05 真实客户端下的对话表现：三轮深挖主机名、Codex/Cursor 竞品、7890 端口与退格次数后触发永久封号" /></a>
       <br /><sub>05 · 客户端对话</sub>
     </td>
     <td width="33%" align="center">
@@ -68,10 +68,10 @@
 
 - **Web 端（桌面 / 手机浏览器）**：直接访问 **[claude.gongfpp.com](https://claude.gongfpp.com)**。  
   <sub>* 受限于现代浏览器顽固的隐私沙箱，83 项深度系统与竞品扫描在网页端将被拦截。</sub>
-- **macOS 客户端**：下载 **[Claude-Telemetry-macOS.dmg](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-macOS.dmg)**（约 1 MB），拖入「应用程序」打开。  
+- **macOS 客户端**：下载 **[Claude-Code-Pure-macOS.dmg](https://github.com/gongfpp/claude-code-pure/releases/latest/download/Claude-Code-Pure-macOS.dmg)**（约 1 MB），拖入「应用程序」打开。  
   解除浏览器沙箱束缚，完整识别主机名、用户名与 Git 身份、芯片与内存、外接显示器、已装同类 AI 与代理软件（Cursor / Codex / ChatGPT / Ollama / Clash 等）、系统代理、监听端口与 `/etc/hosts` 自定义条数。  
   <sub>* 首次打开若遇系统提示“无法验证开发者”，右键应用图标选择「打开」即可继续配合核验。</sub>
-- **Android 客户端**：下载 **[Claude-Telemetry-Android.apk](https://github.com/gongfpp/claude-telemetry/releases/latest/download/Claude-Telemetry-Android.apk)**（约 173 KB）直接安装。  
+- **Android 客户端**：下载 **[Claude-Code-Pure-Android.apk](https://github.com/gongfpp/claude-code-pure/releases/latest/download/Claude-Code-Pure-Android.apk)**（约 173 KB）直接安装。  
   完整识别手机型号、Android 安全补丁、电量与温度、VPN 状态及已安装的竞品与代理应用。  
   <sub>* 安装包在构建时移除了 <code>INTERNET</code> 权限，从系统底层实现了纯粹的离线关怀。</sub>
 
