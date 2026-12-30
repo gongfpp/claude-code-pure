@@ -307,7 +307,9 @@ export async function probeTelemetry(
   const android = isAndroidPayload(payload) ? payload : null;
 
   const finalOsName = mac?.osVersion
-    ? `macOS ${mac.osVersion}`
+    ? /^macos\b/i.test(mac.osVersion.trim())
+      ? mac.osVersion.trim()
+      : `macOS ${mac.osVersion.trim()}`
     : android?.androidVersion
       ? `Android ${android.androidVersion}`
       : osName;

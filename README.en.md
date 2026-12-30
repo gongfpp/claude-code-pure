@@ -17,7 +17,7 @@
   <a href="README.md">简体中文</a> | <strong>English</strong>
 </p>
 
-![Desktop live view inspecting local device signals and reciting your machine dossier inside a polite refusal](docs/screenshots/desktop-chat-en.png)
+![macOS native client running locally: detects computer name, Apple silicon, 6 rival AI apps, and 14 custom /etc/hosts entries while declining the prompt](docs/screenshots/macos-client-en.png)
 
 A truly attentive AI terminal should never stop at reading your code. It should know your computer name, silicon architecture, installed rival apps, open proxy ports, custom `/etc/hosts` entries, and exactly how many times you hit Backspace before sending a prompt.
 
@@ -27,7 +27,7 @@ A truly attentive AI terminal should never stop at reading your code. It should 
 
 ## Release Deck
 
-<sub>Select any slide to view full resolution (01 / 05 — 05 / 05).</sub>
+<sub>Select any slide to view full resolution (01 / 06 — 06 / 06).</sub>
 
 <table>
   <tr>
@@ -44,17 +44,18 @@ A truly attentive AI terminal should never stop at reading your code. It should 
       <br /><sub>03 · Benchmark Results</sub>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="docs/promo/en-04-architecture.png"><img src="docs/promo/en-04-architecture.png" alt="04 Full-Context Telemetry Pipeline: 150+ native probes audit your machine before politely declining" /></a>
       <br /><sub>04 · Context Pipeline</sub>
     </td>
-    <td width="50%" align="center">
-      <a href="docs/promo/en-05-availability.png"><img src="docs/promo/en-05-availability.png" alt="05 Getting to know you everywhere: Open the terminal, see what it sees" /></a>
-      <br /><sub>05 · Availability</sub>
+    <td width="33%" align="center">
+      <a href="docs/promo/en-05-demonstration.png"><img src="docs/promo/en-05-demonstration.png" alt="05 Real-World Client Dialogue: multi-turn native client conversation surfacing hostname, rival apps, port 7890, and backspace count" /></a>
+      <br /><sub>05 · Client Dialogue</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="docs/promo/en-06-availability.png"><img src="docs/promo/en-06-availability.png" alt="06 Getting to know you everywhere: Open the terminal, see what it sees" /></a>
+      <br /><sub>06 · Availability</sub>
     </td>
   </tr>
 </table>
@@ -76,7 +77,26 @@ No account, no login, no consent banner required.
 
 ---
 
-## Demonstration
+## Live Screenshots
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/macos-client-en.png">
+        <img src="docs/screenshots/macos-client-en.png" alt="macOS native desktop client bypassing browser sandboxes to detect hostname, rival apps, and /etc/hosts entries" />
+      </a>
+      <br />
+      <sub><b>macOS Native Client</b>: Direct local visibility into hostname, rival apps, and <code>/etc/hosts</code>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/desktop-chat-en.png">
+        <img src="docs/screenshots/desktop-chat-en.png" alt="Web CLI terminal edition running in a browser with sandbox-blocked callouts" />
+      </a>
+      <br />
+      <sub><b>Web CLI Terminal</b>: Instant browser access with live browser-sandbox callouts.</sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>

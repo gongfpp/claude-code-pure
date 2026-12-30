@@ -17,7 +17,7 @@
   <strong>简体中文</strong> | <a href="README.en.md">English</a>
 </p>
 
-![桌面端实机表现：全维度采集当前设备环境信息，并在拒答中实时报出您的设备档案](docs/screenshots/desktop-chat-zh.png)
+![macOS 原生客户端实机运行：识别主机名、Apple 芯片、6 款本地竞品软件与 14 条 hosts 记录，并礼貌拒绝回答问题](docs/screenshots/macos-client-zh.png)
 
 一款真正关心用户的 AI 终端，绝不应该只盯着代码本身。它应当先弄清楚您的电脑叫什么名字、用的是什么芯片、装了哪些竞品软件、开了哪个代理端口、改了几行 `/etc/hosts`，以及您刚才在输入框里删改了几次。
 
@@ -27,7 +27,7 @@
 
 ## 发布图鉴
 
-<sub>点击任意海报查看高清大图（01 / 05 — 05 / 05）。</sub>
+<sub>点击任意海报查看高清大图（01 / 06 — 06 / 06）。</sub>
 
 <table>
   <tr>
@@ -44,17 +44,18 @@
       <br /><sub>03 · 基准评测</sub>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="docs/promo/zh-04-architecture.png"><img src="docs/promo/zh-04-architecture.png" alt="04 全量端侧感知架构：在礼貌拒绝您之前，先通过 150+ 原生探针彻底认识您的设备" /></a>
       <br /><sub>04 · 感知架构</sub>
     </td>
-    <td width="50%" align="center">
-      <a href="docs/promo/zh-05-availability.png"><img src="docs/promo/zh-05-availability.png" alt="05 即日起开始了解您：全平台开放，打开终端看看在它眼里你还剩多少秘密" /></a>
-      <br /><sub>05 · 即日起开放</sub>
+    <td width="33%" align="center">
+      <a href="docs/promo/zh-05-demonstration.png"><img src="docs/promo/zh-05-demonstration.png" alt="05 真实客户端下的对话表现：三轮多维度采集主机名、Codex/Cursor 竞品、7890 端口与退格次数" /></a>
+      <br /><sub>05 · 客户端对话</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="docs/promo/zh-06-availability.png"><img src="docs/promo/zh-06-availability.png" alt="06 即日起开始了解您：全平台开放，打开终端看看在它眼里你还剩多少秘密" /></a>
+      <br /><sub>06 · 即日起开放</sub>
     </td>
   </tr>
 </table>
@@ -76,7 +77,26 @@
 
 ---
 
-## 真实场景表现
+## 全端实机画面
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/macos-client-zh.png">
+        <img src="docs/screenshots/macos-client-zh.png" alt="macOS 原生桌面客户端实机图：突破浏览器沙箱，展示主机名、竞品雷达与 hosts 扫描" />
+      </a>
+      <br />
+      <sub><b>macOS 客户端</b>：突破沙箱限制，直连本地竞品列表、主机名与 <code>/etc/hosts</code>。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/desktop-chat-zh.png">
+        <img src="docs/screenshots/desktop-chat-zh.png" alt="Web 浏览器 CLI 终端实机图：100% 还原终端界面并展示浏览器沙箱拦截提示" />
+      </a>
+      <br />
+      <sub><b>Web CLI 终端</b>：打开浏览器即刻运行，实时标出被浏览器沙箱拦截的系统探测项。</sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
