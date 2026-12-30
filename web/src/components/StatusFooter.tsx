@@ -28,7 +28,7 @@ export const StatusFooter: React.FC<StatusFooterProps> = ({
     <footer className="cc-footer">
       <div className="cc-footer-left">
         <span className="cc-zero-proof">
-          <span className="cc-green-dot">●</span> 0 B sent · 100% Local
+          <span className="cc-green-dot">●</span> Umber Finch 1.36 · 0 B sent
         </span>
         <span className="cc-footer-sep">│</span>
         <span className="cc-footer-metric">
@@ -59,13 +59,13 @@ export const StatusFooter: React.FC<StatusFooterProps> = ({
           className={`cc-footer-btn ${streamerMode ? 'is-active-green' : ''}`}
           onClick={onToggleStreamer}
         >
-          [{lang === 'zh' ? `Streamer脱敏: ${streamerMode ? 'ON' : 'OFF'}` : `Streamer: ${streamerMode ? 'ON' : 'OFF'}`}]
+          [{lang === 'zh' ? `脱敏视图: ${streamerMode ? 'ON' : 'OFF'}` : `Redact: ${streamerMode ? 'ON' : 'OFF'}`}]
         </button>
         <button type="button" className="cc-footer-btn cc-btn-orange" onClick={onOpenDoctor}>
           [{lang === 'zh' ? '/doctor 136档案' : '/doctor 136 Dossier'}]
         </button>
         <button type="button" className="cc-footer-btn" onClick={onExportMeme}>
-          [{lang === 'zh' ? '/export 导出梗图' : '/export Meme PNG'}]
+          [{lang === 'zh' ? '/export 导出记录' : '/export PNG'}]
         </button>
         <button type="button" className="cc-footer-btn" onClick={onOpenDownload}>
           [/download Mac/Android]

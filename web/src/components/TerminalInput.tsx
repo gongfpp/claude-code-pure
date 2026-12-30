@@ -163,11 +163,11 @@ export const TerminalInput: React.FC<TerminalInputProps> = ({
           placeholder={
             disabled
               ? lang === 'zh'
-                ? 'Umber Finch 正在扫描您的设备指纹…'
-                : 'Umber Finch is auditing your machine…'
+                ? '正在评估环境合规性…'
+                : 'Evaluating environment compliance…'
               : lang === 'zh'
-                ? '输入任意问题（反正不会答）或输入 / 查看命令…'
-                : 'Ask anything (will not be answered) or type / for commands…'
+                ? '输入任意问题，或输入 / 查看合规指令…'
+                : 'Ask anything, or type / for compliance commands…'
           }
           autoComplete="off"
           autoCorrect="off"

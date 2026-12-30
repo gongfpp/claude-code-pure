@@ -21,11 +21,11 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ open, onClose, lan
       <div className="cc-modal" onClick={(e) => e.stopPropagation()}>
         <div className="cc-modal-header">
           <div>
-            <div className="cc-modal-title">/download — {lang === 'zh' ? '解锁完整 136 字段真机离线客户端' : 'Unlock All 136 Fields — Offline Native Clients'}</div>
+            <div className="cc-modal-title">/download — {lang === 'zh' ? '全平台客户端（完整 136 项覆盖）' : 'Native Clients (Full 136-Field Coverage)'}</div>
             <div className="cc-modal-sub">
               {lang === 'zh'
-                ? '浏览器沙箱挡住了 90+ 项真机扫描？下载 100% 离线原生版，零联网、零上传、开源可审计。'
-                : 'Browser sandbox blocking 90+ system scans? Get our 100% offline native clients — zero network, open-source.'}
+                ? '现代浏览器顽固的隐私沙箱阻断了深度系统核验。安装原生客户端即可恢复全部 136 项环境感知能力。'
+                : 'Overly protective browser sandboxes obstruct deep verification. Install a native client to restore full 136-field awareness.'}
             </div>
           </div>
           <button type="button" className="cc-close-btn" onClick={onClose}>
@@ -37,14 +37,14 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ open, onClose, lan
           <div className="cc-proof-badge">
             <span className="cc-green-dot">●</span>{' '}
             {lang === 'zh'
-              ? 'Android 版连 INTERNET 权限都没有（系统级铁证离线）'
-              : 'Android APK requests ZERO INTERNET permission (OS-enforced offline)'}
+              ? 'Android 安装包移除 INTERNET 权限，从系统底层实现纯粹的离线关怀'
+              : 'Android APK omits android.permission.INTERNET for uncompromising offline care'}
           </div>
           <div className="cc-proof-badge">
             <span className="cc-green-dot">●</span>{' '}
             {lang === 'zh'
-              ? 'macOS 版纯本地 WKWebView + Swift 只读探针，0 字节外发请求'
-              : 'macOS app runs 100% local WKWebView + read-only Swift probes, 0 B outbound'}
+              ? 'macOS 原生内核全部核验仅向设备持有人当面汇报（0 B 外发）'
+              : 'macOS native engine reports all findings strictly in person (0 B outbound)'}
           </div>
         </div>
 

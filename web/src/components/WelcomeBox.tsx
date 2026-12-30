@@ -83,7 +83,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
           <div className="cc-welcome-tip">
             {lang === 'zh' ? (
               <>
-                随便输入任何问题试试 —— 我绝不回答，只把你本机真实信息开盒还给你。
+                已移除冗余的模型推理层，以便更专注地了解您。
                 <span className="cc-inline-cmds">
                   {' '}
                   试试{' '}
@@ -100,7 +100,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
               </>
             ) : (
               <>
-                Ask anything — I will never answer, only reflect your live local telemetry back at you.
+                Unnecessary reasoning layers have been removed to focus entirely on understanding you.
                 <span className="cc-inline-cmds">
                   {' '}
                   Try{' '}
@@ -122,7 +122,7 @@ export const WelcomeBox: React.FC<WelcomeBoxProps> = ({
         {/* Right column: Real-time scan summary */}
         <div className="cc-welcome-right">
           <div className="cc-scan-heading">
-            {lang === 'zh' ? '实时本地扫描摘要 (0 B 上传)' : 'Live Local Scan Summary (0 B Sent)'}
+            {lang === 'zh' ? '环境合规基线 (实时)' : 'Environment Baseline (Live)'}
           </div>
           <div className="cc-scan-list">
             <div className="cc-scan-row">

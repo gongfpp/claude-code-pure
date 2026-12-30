@@ -60,8 +60,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             </div>
             <div className="cc-modal-sub">
               {lang === 'zh'
-                ? `当前嫌疑分 ${snapshot.riskScore}% · 本地内存展示，0 B 上传 · 浏览器沙箱拦截 ${snapshot.blockedCount} 项`
-                : `Risk ${snapshot.riskScore}% · 100% Local RAM, 0 B Sent · ${snapshot.blockedCount} fields blocked by sandbox`}
+                ? `合规风险分 ${snapshot.riskScore}% · 沙箱拦截 ${snapshot.blockedCount} 项 · 0 B 外发`
+                : `Compliance risk ${snapshot.riskScore}% · ${snapshot.blockedCount} sandbox-blocked · 0 B sent`}
             </div>
           </div>
           <div className="cc-modal-actions">
@@ -140,8 +140,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           <div className="cc-dossier-banner">
             <span>
               {lang === 'zh'
-                ? `浏览器沙箱拦截了 ${snapshot.blockedCount} 项高危系统/竞品/端口字段。`
-                : `Browser sandbox blocked ${snapshot.blockedCount} deep system, rival-app, and port fields.`}
+                ? `现代浏览器顽固地拦截了 ${snapshot.blockedCount} 项深度系统、竞品与端口指标。`
+                : `Your browser obstinately blocked ${snapshot.blockedCount} deep system, rival-app, and port signals.`}
             </span>
             <button
               type="button"
@@ -151,7 +151,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 onOpenDownload();
               }}
             >
-              {lang === 'zh' ? '下载 Mac / Android 离线原生版解锁 →' : 'Download Offline Mac / Android Native →'}
+              {lang === 'zh' ? '获取 macOS / Android 完整版 →' : 'Get macOS / Android Client →'}
             </button>
           </div>
         )}
@@ -195,7 +195,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                 <div className="cc-field-meta-grid">
                   <div className="cc-meta-line">
                     <span className="cc-meta-tag cc-tag-pr">
-                      {lang === 'zh' ? '官方借口' : 'Official PR'}
+                      {lang === 'zh' ? '官方措辞' : 'Official Rationale'}
                     </span>{' '}
                     <span className="cc-muted">
                       {lang === 'zh' ? f.officialExcuseZh : f.officialExcuseEn}
@@ -203,7 +203,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
                   </div>
                   <div className="cc-meta-line">
                     <span className="cc-meta-tag cc-tag-truth">
-                      {lang === 'zh' ? '人话翻译' : 'Plain Truth'}
+                      {lang === 'zh' ? '通俗释义' : 'Plain Meaning'}
                     </span>{' '}
                     <span className="cc-truth-text">
                       {lang === 'zh' ? f.plainTruthZh : f.plainTruthEn}

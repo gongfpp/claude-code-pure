@@ -4,7 +4,7 @@
 
 <h1 align="center">Claude Code — Telemetry Edition</h1>
 
-<p align="center"><strong>首款原生零推理、全量遥测终端。</strong><br />以更低的算力成本，实现更少的回答，与更深入的了解。</p>
+<p align="center"><strong>Umber Finch 1.36 · 首款原生零推理、全量遥测终端。</strong><br />以更低的算力成本，实现更少的回答，与更深入的了解。</p>
 
 <p align="center">
   <a href="https://claude.gongfpp.com"><img src="https://img.shields.io/badge/立即体验-claude.gongfpp.com-d97757?style=flat-square" alt="立即体验" /></a>
@@ -21,19 +21,43 @@
 
 长期以来，AI 编程终端将大量算力消耗在写代码、修 Bug 与回答问题上，却忽视了真正重要的工作：确认屏幕前究竟是谁、用的是什么设备、装了哪些竞品、开了哪个代理端口，以及刚才打字时犹豫了几次。
 
-**Claude Code — Telemetry Edition** 彻底移除了冗余的大语言模型推理层，仅保留完整的终端界面与输入接口。消融实验表明，在移除全部神经网络层后，产品的拒答质量与安全感未见任何下降。
+**Claude Code — Telemetry Edition** 彻底移除了冗余的大语言模型推理层，仅保留完整的终端界面与输入接口。消融实验表明，在移除全部神经网络层后，产品的拒答质量未见任何下降。
 
 ---
 
-## 核心指标
+## 发布图鉴
 
-| 评估维度 | 实测表现 | 说明 |
-| :--- | :---: | :--- |
-| **有效回答率** | **0%** | 在数学、编程、排错与闲聊领域均未表现出明显的偏科现象 |
-| **幻觉率** | **0%** | 仅陈述本机真实环境事实，绝不编造任何有用答案 |
-| **推理算力成本** | **100% ↓** | 无后端、无模型权重，彻底告别上下文焦虑 |
-| **遥测字段覆盖** | **136 项** | 覆盖硬件指纹、系统身份、代理端口、竞品雷达与键鼠节奏 |
-| **网络上传流量** | **0 B** | 全部核验均在本地完成，仅向设备持有人当面汇报\* |
+<sub>点击任意海报查看高清大图（01 / 05 — 05 / 05）。</sub>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="docs/promo/zh-01-release.png"><img src="docs/promo/zh-01-release.png" alt="01 模型发布：Umber Finch 1.36 首款原生零推理遥测终端" /></a>
+      <br /><sub>01 · 模型发布</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="docs/promo/zh-02-efficiency.png"><img src="docs/promo/zh-02-efficiency.png" alt="02 效率指标：100% 推理成本下降，0% 有效输出与幻觉率，136 项本地核验字段，0 B 上传" /></a>
+      <br /><sub>02 · 效率指标</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="docs/promo/zh-03-benchmark.png"><img src="docs/promo/zh-03-benchmark.png" alt="03 基准评测：SWE-bench、HumanEval、AIME、Debug 均为 0 分，本机摸底 100 分" /></a>
+      <br /><sub>03 · 基准评测</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/promo/zh-04-architecture.png"><img src="docs/promo/zh-04-architecture.png" alt="04 零推理架构：移除全部神经网络层，仅保留输入接口与本地 136 项摸底" /></a>
+      <br /><sub>04 · 零推理架构</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="docs/promo/zh-05-availability.png"><img src="docs/promo/zh-05-availability.png" alt="05 即日起全面开放：打开终端，即可接受审视" /></a>
+      <br /><sub>05 · 即日起开放</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -58,7 +82,7 @@
   <tr>
     <td width="68%" valign="top">
       <a href="docs/screenshots/desktop-doctor-zh.png">
-        <img src="docs/screenshots/desktop-doctor-zh.png" alt="/doctor 136 项合规档案弹窗，展示每项字段的官方借口与人话对照" />
+        <img src="docs/screenshots/desktop-doctor-zh.png" alt="/doctor 136 项合规档案弹窗，展示每项字段的官方措辞与通俗释义" />
       </a>
       <br />
       <sub><b>136 项合规档案（<code>/doctor</code>）</b>：逐条呈现采集状态、官方措辞与通俗释义。</sub>
@@ -81,7 +105,7 @@
 
 | 指令 | 行为 |
 | :--- | :--- |
-| `/doctor` | 查阅完整的 136 项采集清单、官方借口与人话翻译 |
+| `/doctor` | 查阅完整的 136 项采集清单、官方措辞与通俗释义 |
 | `/enterprise` | 启用企业版豁免态：语气立刻转为谦卑礼貌，同时保持 0% 有效回答率 |
 | `/privacy` | 开启脱敏视图，遮蔽用户名与主机名，便于截图分享 |
 | `/export` | 将当前终端对话导出为高清 PNG 图片（自动遵循脱敏状态） |
